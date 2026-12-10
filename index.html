@@ -279,11 +279,12 @@
             <button onclick="closeSettings()" class="text-slate-400 hover:text-slate-700 transition-colors"><i class="fa-solid fa-xmark text-2xl"></i></button>
         </div>
         
-        <div class="mb-6 bg-slate-50 p-4 rounded-xl border border-slate-200">
-            <label class="block text-sm font-bold text-slate-700 mb-2">Gemini 1.5 Pro API Key</label>
-            <input type="password" id="api-key-input" class="form-input transition-colors focus:border-forest focus:ring-1 focus:ring-forest outline-none" placeholder="AIzaSy...">
-            <p class="text-xs text-slate-500 mt-3 leading-relaxed">
-                RockID Pro uses the Gemini vision model locally in your browser. Get a free API key from <a href="https://aistudio.google.com/" target="_blank" class="text-blue-600 hover:underline font-medium">Google AI Studio</a>. <br><br><strong>Note:</strong> Your key is securely stored in your browser's local storage and never sent to a third-party server.
+        <div class="mb-6 bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-3">
+            <label class="block text-sm font-bold text-slate-700">Shared Apps Backend Credentials</label>
+            <input type="text" id="backend-user-input" class="form-input transition-colors focus:border-forest focus:ring-1 focus:ring-forest outline-none" placeholder="Username (e.g. distantvision85@gmail.com)" autocomplete="username">
+            <input type="password" id="backend-pass-input" class="form-input transition-colors focus:border-forest focus:ring-1 focus:ring-forest outline-none" placeholder="Backend Password" autocomplete="current-password">
+            <p class="text-xs text-slate-500 leading-relaxed">
+                RockID Pro routes Gemini 2.5 Flash vision requests through your shared <strong>apps-backend</strong> Cloud Run proxy. Credentials are stored only in this browser's local storage.
             </p>
         </div>
 
@@ -304,7 +305,9 @@
 
 <script>
     // --- Application State ---
-    let apiKey = localStorage.getItem('rockid_apikey') || '';
+    const APPS_BACKEND_AI_URL = 'https://apps-backend-659234514529.us-west1.run.app/api/ai/generate';
+    let backendUser = localStorage.getItem('rockid_backend_user') || 'distantvision85@gmail.com';
+    let backendPass = localStorage.getItem('rockid_backend_pass') || '';
     let useMindat = localStorage.getItem('rockid_useMindat') !== 'false';
     let historyData = [];
     try {
@@ -318,10 +321,11 @@
 
     // --- Initialization ---
     window.addEventListener('DOMContentLoaded', () => {
-        if (!apiKey) {
+        if (!backendUser || !backendPass) {
             openSettings();
         }
-        document.getElementById('api-key-input').value = apiKey;
+        document.getElementById('backend-user-input').value = backendUser;
+        document.getElementById('backend-pass-input').value = backendPass;
         document.getElementById('mindat-toggle').checked = useMindat;
         renderHistory();
         setupDragAndDrop();
@@ -332,20 +336,23 @@
     // --- Core Settings Logic ---
     function openSettings() {
         document.getElementById('settings-modal').style.display = 'flex';
-        document.getElementById('api-key-input').value = apiKey;
+        document.getElementById('backend-user-input').value = backendUser;
+        document.getElementById('backend-pass-input').value = backendPass;
     }
     
     function closeSettings() {
         document.getElementById('settings-modal').style.display = 'none';
-        if (!apiKey && !localStorage.getItem('rockid_apikey')) {
-            alert('An API key is required to use this application.');
+        if (!backendUser || !backendPass) {
+            alert('Apps Backend credentials are required to analyze rocks.');
         }
     }
     
     function saveSettings() {
-        apiKey = document.getElementById('api-key-input').value.trim();
+        backendUser = document.getElementById('backend-user-input').value.trim();
+        backendPass = document.getElementById('backend-pass-input').value;
         useMindat = document.getElementById('mindat-toggle').checked;
-        localStorage.setItem('rockid_apikey', apiKey);
+        localStorage.setItem('rockid_backend_user', backendUser);
+        localStorage.setItem('rockid_backend_pass', backendPass);
         localStorage.setItem('rockid_useMindat', useMindat);
         closeSettings();
     }
@@ -507,7 +514,7 @@
     // --- Gemini AI and Mindat Orchestration ---
     async function analyzeRock() {
         if (!currentImageBase64) return;
-        if (!apiKey) {
+        if (!backendUser || !backendPass) {
             openSettings();
             return;
         }
@@ -567,19 +574,32 @@
                 }
             };
 
-            const resp = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent?key=${apiKey}`, {
+            const authHeader = 'Basic ' + btoa(`${backendUser}:${backendPass}`);
+            const resp = await fetch(APPS_BACKEND_AI_URL, {
                 method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify(requestBody)
+                headers: {
+                    'Content-Type': 'application/json',
+                    'Authorization': authHeader
+                },
+                body: JSON.stringify({
+                    model: 'gemini-2.5-flash',
+                    contents: requestBody.contents,
+                    generationConfig: requestBody.generationConfig
+                })
             });
 
             if (!resp.ok) {
-                const errResult = await resp.json();
-                throw new Error(errResult.error?.message || 'Gemini API Request Failed');
+                const errText = await resp.text();
+                let errMsg = `Apps Backend HTTP ${resp.status}`;
+                try {
+                    const errJson = JSON.parse(errText);
+                    errMsg = errJson.error?.message || errJson.error || errMsg;
+                } catch(_) {}
+                throw new Error(errMsg);
             }
 
             const data = await resp.json();
-            const rawText = data.candidates[0].content.parts[0].text;
+            const rawText = data.text || data.raw?.candidates?.[0]?.content?.parts?.[0]?.text || '';
             
             let result;
             try { 
@@ -760,10 +780,12 @@
         if(confirm("Are you sure you want to delete all history and clear your settings?")) {
             localStorage.removeItem('rockid_history');
             localStorage.removeItem('rockid_apikey');
+            localStorage.removeItem('rockid_backend_user');
+            localStorage.removeItem('rockid_backend_pass');
             localStorage.removeItem('rockid_useMindat');
             historyData = [];
-            apiKey = '';
-            document.getElementById('api-key-input').value = '';
+            backendPass = '';
+            document.getElementById('backend-pass-input').value = '';
             
             renderHistory();
             document.getElementById('results-view').style.display = 'none';
