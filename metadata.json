@@ -1,0 +1,6 @@
+{
+  "name": "RockID Pro",
+  "description": "Rock and mineral identification using Gemini 1.5 Pro and OpenMindat API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

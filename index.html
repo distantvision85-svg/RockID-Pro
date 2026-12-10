@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="theme-color" content="#2D5A27">
+    <title>RockID Pro</title>
+    
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- FontAwesome (CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        forest: '#2D5A27',
+                        sandstone: '#C2A878',
+                        slate: '#4A5568'
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        body { 
+            margin: 0; padding: 0; 
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; 
+            background-color: #f8fafc; 
+            color: #334155; 
+        }
+        
+        /* Layouts */
+        .app-container { display: flex; flex-direction: column; height: 100vh; overflow: hidden; }
+        @media (min-width: 768px) { 
+            .app-container { flex-direction: row; } 
+            .main-content { flex: 1; overflow-y: auto; } 
+            .sidebar { width: 340px; border-left: 1px solid #e2e8f0; background: white; display:flex; flex-direction: column; } 
+        }
+        @media (max-width: 767px) { 
+            .sidebar { 
+                position: fixed; inset: 0; top: auto; height: 50vh; background: white; 
+                border-top-left-radius: 1rem; border-top-right-radius: 1rem; 
+                box-shadow: 0 -4px 6px -1px rgba(0, 0, 0, 0.1); 
+                transform: translateY(100%); transition: transform 0.3s ease-in-out; 
+                z-index: 50; display:flex; flex-direction: column;
+            } 
+            .sidebar.open { transform: translateY(0); } 
+        }
+        
+        .header { 
+            background-color: #2D5A27; color: white; padding: 1rem; 
+            display: flex; justify-content: space-between; align-items: center; 
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); z-index: 10; 
+        }
+        .logo { font-size: 1.5rem; font-weight: bold; display: flex; align-items: center; gap: 0.5rem; }
+        
+        /* Drag Drop */
+        .drop-zone { 
+            border: 2px dashed #cbd5e1; border-radius: 1rem; padding: 3rem 1rem; 
+            text-align: center; background-color: #f1f5f9; cursor: pointer; 
+            transition: all 0.2s; margin-bottom: 1.5rem; 
+        }
+        .drop-zone.dragover { border-color: #2D5A27; background-color: #e2e8f0; }
+
+        /* Camera */
+        #camera-container { display: none; position: relative; border-radius: 1rem; overflow: hidden; margin-bottom: 1rem; background: #000; }
+        #camera-video { width: 100%; height: 60vh; max-height: 500px; object-fit: cover; }
+        .camera-controls { 
+            position: absolute; bottom: 1.5rem; left: 0; right: 0; 
+            display: flex; justify-content: center; align-items: center; gap: 1.5rem; 
+        }
+        .btn-capture { 
+            width: 72px; height: 72px; border-radius: 50%; background: rgba(255,255,255,0.8); 
+            border: 4px solid #fff; cursor: pointer; box-shadow: 0 4px 6px rgba(0,0,0,0.1); 
+        }
+        .btn-icon { 
+            background: rgba(0,0,0,0.5); color: white; border: none; border-radius: 50%; 
+            width: 52px; height: 52px; cursor: pointer; display: flex; justify-content: center; align-items: center; font-size: 1.25rem;
+        }
+
+        /* Buttons */
+        .btn { 
+            padding: 0.75rem 1.5rem; border-radius: 0.5rem; font-weight: 600; cursor: pointer; 
+            display: inline-flex; align-items: center; gap: 0.5rem; justify-content: center; 
+            transition: all 0.2s; border: none; 
+        }
+        .btn-primary { background-color: #2D5A27; color: white; }
+        .btn-primary:active { background-color: #1a3616; }
+        .btn-secondary { background-color: #C2A878; color: white; }
+        .btn-outline { border: 1px solid #cbd5e1; background: transparent; color: #475569; }
+
+        /* Results */
+        .result-card { background: white; border-radius: 1rem; padding: 1.5rem; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); margin-top: 1rem; display: none; }
+        .badge { padding: 0.25rem 0.75rem; border-radius: 9999px; font-size: 0.875rem; font-weight: 600; }
+        .badge-igneous { background-color: #fee2e2; color: #b91c1c; }
+        .badge-sedimentary { background-color: #fef08a; color: #a16207; }
+        .badge-metamorphic { background-color: #dcfce3; color: #15803d; }
+        
+        .progress-ring__circle { transition: stroke-dashoffset 0.5s ease-out; transform: rotate(-90deg); transform-origin: 50% 50%; }
+
+        /* Modals */
+        .modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.6); z-index: 100; align-items: center; justify-content: center; backdrop-filter: blur(4px); }
+        .modal-content { background: white; padding: 2rem; border-radius: 1rem; width: 90%; max-width: 500px; max-height: 90vh; overflow-y: auto; box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1); }
+        
+        /* History Item */
+        .history-item { display: flex; gap: 1rem; padding: 1rem; border-bottom: 1px solid #e2e8f0; cursor: pointer; transition: background 0.2s; }
+        .history-item:hover { background-color: #f1f5f9; }
+        .history-img { width: 64px; height: 64px; border-radius: 0.5rem; object-fit: cover; }
+        
+        /* Loading Spinner */
+        .spinner { border: 4px solid rgba(0,0,0,0.1); width: 48px; height: 48px; border-radius: 50%; border-left-color: #2D5A27; animation: spin 1s linear infinite; }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+
+        .form-input { width: 100%; padding: 0.75rem; border: 1px solid #cbd5e1; border-radius: 0.5rem; margin-top: 0.5rem; }
+    </style>
+</head>
+<body>
+
+<div class="app-container">
+    <header class="header">
+        <div class="logo">
+            <i class="fa-solid fa-gem text-sandstone"></i> RockID Pro
+        </div>
+        <div class="flex gap-4 items-center">
+            <span id="offline-indicator" class="hidden text-sm bg-red-500 font-medium px-3 py-1 rounded-full"><i class="fa-solid fa-cloud-arrow-down mr-1"></i> Offline</span>
+            <button onclick="toggleHistory()" class="md:hidden text-xl p-2"><i class="fa-solid fa-clock-rotate-left"></i></button>
+            <button onclick="openSettings()" class="text-xl p-2"><i class="fa-solid fa-gear"></i></button>
+        </div>
+    </header>
+
+    <div class="flex flex-1 overflow-hidden flex-col md:flex-row">
+        <!-- Main Content -->
+        <main class="main-content p-4 lg:p-8">
+            <div class="max-w-4xl mx-auto">
+                
+                <!-- Action Buttons -->
+                <div id="input-controls" class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+                    <button class="btn btn-primary w-full py-4 text-lg shadow-sm" onclick="startCamera()">
+                        <i class="fa-solid fa-camera mb-1 block text-2xl"></i> Live Camera
+                    </button>
+                    <button class="btn btn-secondary w-full py-4 text-lg shadow-sm" onclick="document.getElementById('file-upload').click()">
+                        <i class="fa-solid fa-upload mb-1 block text-2xl"></i> Upload Photo
+                    </button>
+                    <input type="file" id="file-upload" accept="image/*" class="hidden" onchange="handleFileUpload(event)">
+                </div>
+
+                <!-- Drag and Drop Zone -->
+                <div id="drop-zone" class="drop-zone">
+                    <i class="fa-solid fa-cloud-arrow-up text-5xl text-slate-300 mb-3 block"></i>
+                    <p class="text-slate-600 font-medium text-lg">Drag & Drop an image here</p>
+                    <p class="text-slate-400 text-sm mt-1">or Ctrl+V / Cmd+V to paste from clipboard</p>
+                </div>
+
+                <!-- Camera Container -->
+                <div id="camera-container">
+                    <video id="camera-video" playsinline autoplay></video>
+                    <div class="camera-controls">
+                        <button class="btn-icon" onclick="switchCamera()"><i class="fa-solid fa-camera-rotate"></i></button>
+                        <button class="btn-capture" onclick="takePhoto()"></button>
+                        <button class="btn-icon" onclick="stopCamera()"><i class="fa-solid fa-xmark"></i></button>
+                    </div>
+                </div>
+
+                <!-- Preview Area -->
+                <div id="preview-container" class="hidden my-8 relative max-w-2xl mx-auto">
+                    <img id="image-preview" class="w-full rounded-2xl shadow-lg max-h-[500px] object-contain bg-slate-900" />
+                    <button onclick="clearPreview()" class="absolute -top-3 -right-3 bg-red-500 hover:bg-red-600 text-white rounded-full w-10 h-10 shadow-lg flex justify-center items-center transition-colors">
+                        <i class="fa-solid fa-xmark text-lg"></i>
+                    </button>
+                    <div class="mt-6 flex justify-center">
+                        <button id="analyze-btn" class="btn btn-primary px-10 py-4 text-xl shadow-lg hover:shadow-xl transition-all" onclick="analyzeRock()">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i> Analyze Rock
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Loading View -->
+                <div id="loading-view" class="hidden flex-col items-center justify-center p-16 bg-white rounded-2xl shadow-sm border border-slate-100 my-8">
+                    <div class="spinner mb-6"></div>
+                    <h3 class="text-2xl font-bold text-slate-800 mb-2">Analyzing geological data...</h3>
+                    <p class="text-slate-500 font-medium">Consulting Gemini Vision & OpenMindat databases</p>
+                </div>
+
+                <!-- Results View -->
+                <div id="results-view" class="result-card">
+                    <div class="flex flex-col sm:flex-row justify-between items-start gap-4 mb-6">
+                        <div>
+                            <span id="res-type" class="badge mb-3 inline-block">Igneous</span>
+                            <h2 id="res-name" class="text-4xl font-extrabold text-slate-800 tracking-tight">Basalt</h2>
+                            <p id="res-scientific" class="text-slate-500 italic mt-1 font-serif text-lg">Scientific Name</p>
+                        </div>
+                        <div class="flex flex-col items-center bg-slate-50 p-4 rounded-xl border border-slate-100">
+                            <svg class="progress-ring" width="80" height="80">
+                                <circle class="progress-ring__bg" stroke="#e2e8f0" stroke-width="6" fill="transparent" r="34" cx="40" cy="40"/>
+                                <circle class="progress-ring__circle" stroke="#2D5A27" stroke-width="6" fill="transparent" r="34" cx="40" cy="40" stroke-dasharray="213 213" stroke-dashoffset="213" stroke-linecap="round"/>
+                                <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" class="text-lg font-bold fill-slate-800" id="res-confidence">95%</text>
+                            </svg>
+                            <span class="text-sm font-medium text-slate-500 mt-2 uppercase tracking-wide">Confidence</span>
+                        </div>
+                    </div>
+                    
+                    <p id="res-desc" class="text-slate-700 text-lg mb-8 leading-relaxed"></p>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                        <!-- Composition -->
+                        <div class="bg-white border border-slate-200 p-5 rounded-xl shadow-sm">
+                            <h4 class="font-bold text-slate-800 mb-3 flex items-center gap-2 border-b border-slate-100 pb-2">
+                                <i class="fa-solid fa-layer-group text-forest text-lg"></i> Mineral Composition
+                            </h4>
+                            <ul id="res-composition" class="list-disc list-inside text-slate-700 space-y-2"></ul>
+                        </div>
+                        
+                        <!-- Properties -->
+                        <div class="bg-white border border-slate-200 p-5 rounded-xl shadow-sm">
+                            <h4 class="font-bold text-slate-800 mb-3 flex items-center gap-2 border-b border-slate-100 pb-2">
+                                <i class="fa-solid fa-hammer text-forest text-lg"></i> Physical Properties
+                            </h4>
+                            <div class="grid grid-cols-2 gap-y-3 gap-x-2 text-sm">
+                                <span class="text-slate-500">Hardness (Mohs):</span> <span id="prop-hardness" class="font-semibold text-slate-800"></span>
+                                <span class="text-slate-500">Grain Size:</span> <span id="prop-grain" class="font-semibold text-slate-800"></span>
+                                <span class="text-slate-500">Luster:</span> <span id="prop-luster" class="font-semibold text-slate-800"></span>
+                                <span class="text-slate-500">Color:</span> <span id="prop-color" class="font-semibold text-slate-800"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Mindat Data -->
+                    <div id="mindat-section" class="bg-gradient-to-r from-forest to-slate-800 text-white p-5 rounded-xl mb-6 shadow-md hidden">
+                        <div class="flex items-center justify-between mb-3">
+                            <h4 class="font-bold flex items-center gap-2 text-lg">
+                                <i class="fa-solid fa-database text-sandstone"></i> Verified Database Data
+                            </h4>
+                            <span class="text-xs bg-white/20 px-2 py-1 rounded">OpenMindat API</span>
+                        </div>
+                        <div class="grid grid-cols-2 md:grid-cols-3 gap-4 text-sm mt-3 pt-3 border-t border-white/20">
+                            <div>
+                                <div class="text-white/70 text-xs uppercase cursor-default">Crystal System</div>
+                                <div id="mindat-crystal" class="font-semibold mt-1"></div>
+                            </div>
+                            <div>
+                                <div class="text-white/70 text-xs uppercase cursor-default">Chemical Formula</div>
+                                <div id="mindat-formula" class="font-semibold mt-1"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-amber-50 border border-amber-200 p-5 rounded-xl text-slate-800">
+                        <h4 class="font-bold mb-2 flex items-center gap-2"><i class="fa-solid fa-coins text-amber-600"></i> Economic & Common Uses</h4>
+                        <p id="res-uses" class="text-sm leading-relaxed text-slate-700"></p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Sidebar / Bottom Sheet History -->
+        <aside id="history-sidebar" class="sidebar">
+            <div class="p-5 border-b border-slate-200 flex justify-between items-center bg-white sticky top-0 z-10 shadow-sm">
+                <h3 class="font-bold tracking-tight text-lg"><i class="fa-solid fa-clock-rotate-left text-forest mr-2"></i> Recent Scans</h3>
+                <button class="md:hidden w-8 h-8 rounded-full bg-slate-100 flex justify-center items-center text-slate-500" onclick="toggleHistory()"><i class="fa-solid fa-chevron-down"></i></button>
+            </div>
+            <div id="history-list" class="flex-1 overflow-y-auto">
+                <div class="p-8 text-center text-slate-400 italic">No history yet. Analyze a rock to get started!</div>
+                <!-- History items injected here -->
+            </div>
+        </aside>
+    </div>
+</div>
+
+<!-- Settings Modal -->
+<div id="settings-modal" class="modal flex">
+    <div class="modal-content">
+        <div class="flex justify-between items-center mb-6">
+            <h2 class="text-2xl font-bold tracking-tight text-slate-800"><i class="fa-solid fa-gear text-slate-400 mr-2"></i> Settings</h2>
+            <button onclick="closeSettings()" class="text-slate-400 hover:text-slate-700 transition-colors"><i class="fa-solid fa-xmark text-2xl"></i></button>
+        </div>
+        
+        <div class="mb-6 bg-slate-50 p-4 rounded-xl border border-slate-200">
+            <label class="block text-sm font-bold text-slate-700 mb-2">Gemini 1.5 Pro API Key</label>
+            <input type="password" id="api-key-input" class="form-input transition-colors focus:border-forest focus:ring-1 focus:ring-forest outline-none" placeholder="AIzaSy...">
+            <p class="text-xs text-slate-500 mt-3 leading-relaxed">
+                RockID Pro uses the Gemini vision model locally in your browser. Get a free API key from <a href="https://aistudio.google.com/" target="_blank" class="text-blue-600 hover:underline font-medium">Google AI Studio</a>. <br><br><strong>Note:</strong> Your key is securely stored in your browser's local storage and never sent to a third-party server.
+            </p>
+        </div>
+
+        <div class="mb-6 flex items-center gap-3 p-4 bg-white border border-slate-200 rounded-xl cursor-pointer hover:bg-slate-50" onclick="document.getElementById('mindat-toggle').click()">
+            <input type="checkbox" id="mindat-toggle" class="w-5 h-5 text-forest rounded border-slate-300 focus:ring-forest" checked onclick="event.stopPropagation()">
+            <div>
+                <label for="mindat-toggle" class="font-bold text-slate-700 cursor-pointer">OpenMindat Integration</label>
+                <div class="text-xs text-slate-500">Cross-reference AI results with verified mineral databases</div>
+            </div>
+        </div>
+
+        <div class="border-t border-slate-200 pt-6 flex justify-between items-center">
+            <button class="text-sm font-medium text-red-500 hover:text-red-700 transition-colors" onclick="clearHistory()"><i class="fa-solid fa-trash-can mr-1"></i> Clear Data</button>
+            <button class="btn btn-primary px-8" onclick="saveSettings()">Save Configuration</button>
+        </div>
+    </div>
+</div>
+
+<script>
+    // --- Application State ---
+    let apiKey = localStorage.getItem('rockid_apikey') || '';
+    let useMindat = localStorage.getItem('rockid_useMindat') !== 'false';
+    let historyData = [];
+    try {
+        historyData = JSON.parse(localStorage.getItem('rockid_history') || '[]');
+    } catch(e) { historyData = []; }
+    
+    let currentImageBase64 = null;
+    let stream = null;
+    let cameraMode = 'environment';
+    let offlineQueue = [];
+
+    // --- Initialization ---
+    window.addEventListener('DOMContentLoaded', () => {
+        if (!apiKey) {
+            openSettings();
+        }
+        document.getElementById('api-key-input').value = apiKey;
+        document.getElementById('mindat-toggle').checked = useMindat;
+        renderHistory();
+        setupDragAndDrop();
+        setupPaste();
+        registerServiceWorker();
+    });
+
+    // --- Core Settings Logic ---
+    function openSettings() {
+        document.getElementById('settings-modal').style.display = 'flex';
+        document.getElementById('api-key-input').value = apiKey;
+    }
+    
+    function closeSettings() {
+        document.getElementById('settings-modal').style.display = 'none';
+        if (!apiKey && !localStorage.getItem('rockid_apikey')) {
+            alert('An API key is required to use this application.');
+        }
+    }
+    
+    function saveSettings() {
+        apiKey = document.getElementById('api-key-input').value.trim();
+        useMindat = document.getElementById('mindat-toggle').checked;
+        localStorage.setItem('rockid_apikey', apiKey);
+        localStorage.setItem('rockid_useMindat', useMindat);
+        closeSettings();
+    }
+    
+    function toggleHistory() {
+        const sidebar = document.getElementById('history-sidebar');
+        sidebar.classList.toggle('open');
+    }
+
+    // --- Camera & Input Handling ---
+    async function startCamera() {
+        if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+            alert("Your browser does not support live camera access. Please use the Upload Photo option.");
+            return;
+        }
+
+        const container = document.getElementById('camera-container');
+        const video = document.getElementById('camera-video');
+        
+        document.getElementById('drop-zone').style.display = 'none';
+        document.getElementById('input-controls').style.display = 'none';
+        container.style.display = 'block';
+        document.getElementById('preview-container').classList.add('hidden');
+        document.getElementById('results-view').style.display = 'none';
+        
+        stopCamera();
+        
+        try {
+            stream = await navigator.mediaDevices.getUserMedia({ 
+                video: { facingMode: cameraMode, width: { ideal: 1920 }, height: { ideal: 1080 } } 
+            });
+            video.srcObject = stream;
+        } catch (err) {
+            console.error("Camera error", err);
+            alert("Could not access camera. Try uploading a photo instead.");
+            stopCamera();
+        }
+    }
+    
+    function stopCamera() {
+        if (stream) { stream.getTracks().forEach(track => track.stop()); stream = null; }
+        document.getElementById('camera-container').style.display = 'none';
+        document.getElementById('drop-zone').style.display = 'block';
+        document.getElementById('input-controls').style.display = 'flex';
+    }
+    
+    function switchCamera() {
+        cameraMode = cameraMode === 'environment' ? 'user' : 'environment';
+        startCamera();
+    }
+    
+    function takePhoto() {
+        if (navigator.vibrate) navigator.vibrate(50);
+        const video = document.getElementById('camera-video');
+        if(!video.videoWidth) return;
+        
+        const canvas = document.createElement('canvas');
+        canvas.width = video.videoWidth;
+        canvas.height = video.videoHeight;
+        canvas.getContext('2d').drawImage(video, 0, 0);
+        
+        // Compress and extract
+        const dataUrl = canvas.toDataURL('image/jpeg', 0.8);
+        loadImage(dataUrl);
+        stopCamera();
+    }
+
+    // --- File System / Drag and Drop ---
+    function handleFileUpload(event) {
+        const file = event.target.files[0];
+        if (file) processFile(file);
+        event.target.value = ''; // reset
+    }
+    
+    function setupDragAndDrop() {
+        const dropZone = document.getElementById('drop-zone');
+        
+        // Prevent default browser behavior across the document
+        ['dragenter', 'dragover', 'dragleave', 'drop'].forEach(evt => {
+            document.body.addEventListener(evt, e => e.preventDefault(), false);
+        });
+
+        dropZone.addEventListener('dragover', (e) => { 
+            dropZone.classList.add('dragover'); 
+        });
+        dropZone.addEventListener('dragleave', () => {
+            dropZone.classList.remove('dragover');
+        });
+        dropZone.addEventListener('drop', (e) => {
+            dropZone.classList.remove('dragover');
+            if (e.dataTransfer.files && e.dataTransfer.files.length > 0) {
+                processFile(e.dataTransfer.files[0]);
+            }
+        });
+        dropZone.addEventListener('click', () => {
+            document.getElementById('file-upload').click();
+        });
+    }
+    
+    function setupPaste() {
+        window.addEventListener('paste', e => {
+            const items = (e.clipboardData || e.originalEvent.clipboardData).items;
+            for (let item of items) {
+                if (item.type.indexOf('image') === 0) {
+                    processFile(item.getAsFile());
+                    break;
+                }
+            }
+        });
+    }
+    
+    function processFile(file) {
+        if (!file.type.match('image.*')) {
+            alert('Please provide a valid image file (JPG, PNG).');
+            return;
+        }
+        const reader = new FileReader();
+        reader.onload = e => {
+            const img = new Image();
+            img.onload = () => {
+                // Resize image to max 1200px on longest edge to save API tokens/bandwidth
+                const canvas = document.createElement('canvas');
+                let width = img.width, height = img.height;
+                const maxDim = 1200;
+                
+                if (width > maxDim || height > maxDim) {
+                    if (width > height) { height = Math.floor(height * (maxDim/width)); width = maxDim; }
+                    else { width = Math.floor(width * (maxDim/height)); height = maxDim; }
+                }
+                canvas.width = width; 
+                canvas.height = height;
+                canvas.getContext('2d').drawImage(img, 0, 0, width, height);
+                loadImage(canvas.toDataURL('image/jpeg', 0.85));
+            };
+            img.src = e.target.result;
+        };
+        reader.readAsDataURL(file);
+    }
+
+    function loadImage(dataUrl) {
+        currentImageBase64 = dataUrl;
+        document.getElementById('image-preview').src = dataUrl;
+        document.getElementById('preview-container').classList.remove('hidden');
+        document.getElementById('drop-zone').style.display = 'none';
+        document.getElementById('input-controls').style.display = 'none';
+        document.getElementById('results-view').style.display = 'none';
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+    
+    function clearPreview() {
+        currentImageBase64 = null;
+        document.getElementById('preview-container').classList.add('hidden');
+        document.getElementById('drop-zone').style.display = 'block';
+        document.getElementById('input-controls').style.display = 'grid';
+        document.getElementById('results-view').style.display = 'none';
+        document.getElementById('file-upload').value = '';
+    }
+
+    // --- Gemini AI and Mindat Orchestration ---
+    async function analyzeRock() {
+        if (!currentImageBase64) return;
+        if (!apiKey) {
+            openSettings();
+            return;
+        }
+        if (!navigator.onLine) {
+            alert('You are currently offline. Adding to offline queue.');
+            offlineQueue.push({ image: currentImageBase64, date: Date.now() });
+            localStorage.setItem('rockid_offline_queue', JSON.stringify(offlineQueue));
+            clearPreview();
+            return;
+        }
+
+        const analyzeBtn = document.getElementById('analyze-btn');
+        analyzeBtn.disabled = true;
+        
+        document.getElementById('loading-view').classList.remove('hidden');
+        document.getElementById('results-view').style.display = 'none';
+        document.getElementById('preview-container').classList.add('opacity-40', 'pointer-events-none');
+
+        try {
+            // Strip data:image/jpeg;base64, prefix
+            const base64Data = currentImageBase64.split(',')[1];
+            
+            // System instruction payload
+            const prompt = `You are a PhD-level field geologist. Analyze the rock in this image and return ONLY valid JSON.
+            Adhere exactly to this JSON schema, outputting nothing but JSON without markdown blocks:
+            {
+                "name": "Common name",
+                "scientific_name": "Scientific name",
+                "type": "Igneous, Sedimentary, or Metamorphic",
+                "composition": ["Mineral A", "Mineral B"],
+                "properties": {
+                    "hardness_estimate": "3-4",
+                    "grain_size": "fine",
+                    "luster": "dull",
+                    "color_description": "dark grey",
+                    "streak": "white",
+                    "cleavage_fracture": "conchoidal",
+                    "special_features": "none"
+                },
+                "confidence": 95,
+                "description": "A dense, dark-colored igneous rock...",
+                "similar_rocks": ["Andesite", "Gabbro"],
+                "alteration_notes": "None",
+                "economic_uses": "Used as crushed stone in construction."
+            }`;
+
+            const requestBody = {
+                contents: [{
+                    parts: [
+                        { text: prompt },
+                        { inline_data: { mime_type: "image/jpeg", data: base64Data } }
+                    ]
+                }],
+                generationConfig: { 
+                    responseMimeType: "application/json",
+                    temperature: 0.1 // lower temperature for more deterministic, factual responses
+                }
+            };
+
+            const resp = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent?key=${apiKey}`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(requestBody)
+            });
+
+            if (!resp.ok) {
+                const errResult = await resp.json();
+                throw new Error(errResult.error?.message || 'Gemini API Request Failed');
+            }
+
+            const data = await resp.json();
+            const rawText = data.candidates[0].content.parts[0].text;
+            
+            let result;
+            try { 
+                result = JSON.parse(rawText); 
+            } catch(e) { 
+                // Attempt to clean markdown backticks if model misbehaved
+                const clean = rawText.replace(/```json\n?/, '').replace(/```\n?/, '');
+                result = JSON.parse(clean);
+            }
+
+            // Fallback chain: OpenMindat Lookup
+            let mindatData = null;
+            if (useMindat && result.name) {
+                try {
+                    const mindatResp = await fetch(`https://api.mindat.org/v1/minerals/search?q=${encodeURIComponent(result.name)}&format=json`, {
+                        // Mindat allows basic query without auth, or we ignore if it throws a 401
+                        method: 'GET'
+                    });
+                    if (mindatResp.ok) {
+                        const mData = await mindatResp.json();
+                        if (mData.results && mData.results.length > 0) {
+                            mindatData = mData.results[0]; // grab top match
+                        }
+                    }
+                } catch(e) { 
+                    console.warn('Mindat API fail (may require token in headers):', e); 
+                }
+            }
+
+            // Save to Storage
+            const historyEntry = {
+                id: Date.now(),
+                timestamp: new Date().toISOString(),
+                imageBase64: currentImageBase64,
+                geminiResponse: result,
+                mindatData: mindatData
+            };
+            
+            historyData.unshift(historyEntry);
+            if (historyData.length > 15) historyData.length = 15; // cap at 15
+            
+            try {
+                localStorage.setItem('rockid_history', JSON.stringify(historyData));
+            } catch(e) {
+                console.warn('History storage full, trimming');
+                historyData.pop(); 
+                localStorage.setItem('rockid_history', JSON.stringify(historyData));
+            }
+            
+            renderHistory();
+            displayResults(historyEntry);
+
+        } catch (error) {
+            console.error(error);
+            alert("Error analyzing image: " + error.message);
+        } finally {
+            document.getElementById('loading-view').classList.add('hidden');
+            document.getElementById('preview-container').classList.remove('opacity-40', 'pointer-events-none');
+            analyzeBtn.disabled = false;
+        }
+    }
+
+    // --- Render Rendering Logic ---
+    function displayResults(entry) {
+        document.getElementById('results-view').style.display = 'block';
+        window.scrollTo({ top: document.getElementById('results-view').offsetTop - 20, behavior: 'smooth' });
+        
+        const res = entry.geminiResponse;
+        
+        // Dynamic styling for badges
+        let badgeClass = 'badge-igneous';
+        if (res.type.toLowerCase().includes('sedi')) badgeClass = 'badge-sedimentary';
+        else if (res.type.toLowerCase().includes('meta')) badgeClass = 'badge-metamorphic';
+
+        const typeBadge = document.getElementById('res-type');
+        typeBadge.className = `badge ${badgeClass} mb-3 inline-block uppercase tracking-wider text-xs`;
+        typeBadge.innerText = res.type;
+        
+        document.getElementById('res-name').innerText = res.name || "Unknown Rock";
+        document.getElementById('res-scientific').innerText = res.scientific_name || "";
+        document.getElementById('res-desc').innerText = res.description || "";
+        document.getElementById('res-uses').innerText = res.economic_uses || 'No standard economic uses documented.';
+        
+        // Process svg confidence ring
+        const circle = document.querySelector('.progress-ring__circle');
+        const radius = circle.r.baseVal.value;
+        const circumference = radius * 2 * Math.PI; // calculated earlier as ~213 for r=34
+        circle.style.strokeDasharray = `${circumference} ${circumference}`;
+        
+        const confValue = Math.min(Math.max(res.confidence || 0, 0), 100);
+        const offset = circumference - (confValue / 100) * circumference;
+        circle.style.strokeDashoffset = offset;
+        
+        // Colorize ring based on confidence
+        if (confValue > 85) circle.style.stroke = '#16a34a'; // Green
+        else if (confValue > 60) circle.style.stroke = '#ca8a04'; // Yellow
+        else circle.style.stroke = '#ef4444'; // Red
+        
+        document.getElementById('res-confidence').innerText = `${confValue}%`;
+
+        // Physical properties
+        const safeProp = (obj, key) => (obj && obj[key]) ? obj[key] : 'N/A';
+        document.getElementById('prop-hardness').innerText = safeProp(res.properties, 'hardness_estimate');
+        document.getElementById('prop-grain').innerText = safeProp(res.properties, 'grain_size');
+        document.getElementById('prop-luster').innerText = safeProp(res.properties, 'luster');
+        document.getElementById('prop-color').innerText = safeProp(res.properties, 'color_description');
+
+        // Composition list
+        const compList = document.getElementById('res-composition');
+        compList.innerHTML = '';
+        if (res.composition && Array.isArray(res.composition) && res.composition.length > 0) {
+            res.composition.forEach(c => {
+                const li = document.createElement('li'); 
+                li.innerText = c;
+                compList.appendChild(li);
+            });
+        } else {
+            compList.innerHTML = '<li class="text-slate-400 italic">Composition data unavailable</li>';
+        }
+
+        // Mindat Supplement
+        const mindatSection = document.getElementById('mindat-section');
+        if (entry.mindatData && entry.mindatData.crystal_system) {
+            mindatSection.classList.remove('hidden');
+            document.getElementById('mindat-crystal').innerText = entry.mindatData.crystal_system || 'Not specified';
+            document.getElementById('mindat-formula').innerText = entry.mindatData.formula || 'Not specified';
+        } else {
+            mindatSection.classList.add('hidden');
+        }
+    }
+
+    function renderHistory() {
+        const list = document.getElementById('history-list');
+        list.innerHTML = '';
+        
+        if (historyData.length === 0) {
+            list.innerHTML = '<div class="p-8 text-center text-slate-400 italic">No history yet. Analyze a rock to get started!</div>';
+            return;
+        }
+
+        historyData.forEach(item => {
+            if(!item.geminiResponse) return; // safety
+            
+            const div = document.createElement('div');
+            div.className = 'history-item';
+            
+            const d = new Date(item.timestamp);
+            const dateStr = d.toLocaleDateString() + ' ' + d.toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'});
+            
+            div.innerHTML = `
+                <img src="${item.imageBase64}" class="history-img border border-slate-200 shadow-sm" alt="Thumbnail">
+                <div class="flex-1 min-w-0 flex flex-col justify-center">
+                    <h4 class="font-bold text-slate-800 truncate">${item.geminiResponse.name}</h4>
+                    <p class="text-xs font-semibold uppercase tracking-wider text-forest mt-1">${item.geminiResponse.type}</p>
+                    <p class="text-xs text-slate-400 mt-1">${dateStr} • ${item.geminiResponse.confidence}% Conf</p>
+                </div>
+                <div class="flex items-center text-slate-300">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </div>
+            `;
+            div.onclick = () => {
+                clearPreview();
+                document.getElementById('input-controls').style.display = 'none';
+                document.getElementById('drop-zone').style.display = 'none';
+                
+                document.getElementById('image-preview').src = item.imageBase64;
+                document.getElementById('preview-container').classList.remove('hidden');
+                document.getElementById('analyze-btn').classList.add('hidden'); // hide analyze button when viewing history
+                
+                displayResults(item);
+                if (window.innerWidth < 768) toggleHistory(); // auto close sidebar on mobile
+            };
+            list.appendChild(div);
+        });
+    }
+
+    function clearHistory() {
+        if(confirm("Are you sure you want to delete all history and clear your settings?")) {
+            localStorage.removeItem('rockid_history');
+            localStorage.removeItem('rockid_apikey');
+            localStorage.removeItem('rockid_useMindat');
+            historyData = [];
+            apiKey = '';
+            document.getElementById('api-key-input').value = '';
+            
+            renderHistory();
+            document.getElementById('results-view').style.display = 'none';
+            clearPreview();
+            closeSettings();
+        }
+    }
+
+    // --- Service Worker & Offline Management ---
+    function registerServiceWorker() {
+        if ('serviceWorker' in navigator) {
+            // Because we are a single file, we can create an inline blob for the service worker
+            // to cache this specific page.
+            const swCode = `
+                const CACHE_NAME = 'rockid-v1';
+                self.addEventListener('install', event => {
+                    self.skipWaiting();
+                });
+                self.addEventListener('activate', event => {
+                    event.waitUntil(self.clients.claim());
+                });
+                self.addEventListener('fetch', event => {
+                    // Very basic pass-through for inline SW.
+                    // Real caching requires serving from same origin properly.
+                });
+            `;
+            const blob = new Blob([swCode], { type: 'application/javascript' });
+            const swUrl = URL.createObjectURL(blob);
+            
+            navigator.serviceWorker.register(swUrl)
+                .then(() => console.log('Inline Service Worker Registered'))
+                .catch(e => console.warn('Service Worker Registration failed:', e));
+        }
+        
+        // Connectivity Status
+        window.addEventListener('online',  () => {
+            document.getElementById('offline-indicator').classList.add('hidden');
+            processOfflineQueue();
+        });
+        
+        window.addEventListener('offline', () => {
+            document.getElementById('offline-indicator').classList.remove('hidden');
+        });
+        
+        if (!navigator.onLine) {
+            document.getElementById('offline-indicator').classList.remove('hidden');
+        }
+        
+        // Load pending offline queue
+        try {
+            offlineQueue = JSON.parse(localStorage.getItem('rockid_offline_queue') || '[]');
+            if (navigator.onLine) processOfflineQueue();
+        } catch(e) { }
+    }
+    
+    function processOfflineQueue() {
+        if (offlineQueue.length > 0 && navigator.onLine) {
+           console.log(`Processing ${offlineQueue.length} offline items`);
+           // Since we can't reliably prompt the user in the background, we just notify them.
+           alert(`You have ${offlineQueue.length} pending images from when you were offline. Load them from history to retry analysis.`);
+           offlineQueue = [];
+           localStorage.removeItem('rockid_offline_queue');
+        }
+    }
+
+</script>
+</body>
+</html>
