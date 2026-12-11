@@ -1,0 +1,3655 @@
+{
+  "version": "2.0.0",
+  "count": 50,
+  "rocks": [
+    {
+      "id": "basalt",
+      "name": "Basalt",
+      "scientific_name": "Mafic Extrusive Igneous Rock",
+      "category": "Igneous",
+      "mohs_min": 5.5,
+      "mohs_max": 6.5,
+      "hardness_label": "5.5 - 6.5",
+      "luster": [
+        "dull",
+        "earthy"
+      ],
+      "grain_size": [
+        "aphanitic",
+        "porphyritic"
+      ],
+      "colors": [
+        "black",
+        "dark_grey"
+      ],
+      "rgb_prototypes": [
+        [
+          38,
+          40,
+          44
+        ],
+        [
+          62,
+          65,
+          70
+        ],
+        [
+          48,
+          45,
+          42
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "medium",
+        "color_variance": "low",
+        "banding": false,
+        "specular": false
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "weak",
+      "heft": "heavy",
+      "cleavage_fracture": "Conchoidal to uneven fracture",
+      "composition": [
+        "Plagioclase Feldspar",
+        "Pyroxene (Augite)",
+        "Olivine",
+        "Magnetite"
+      ],
+      "chemical_formula": "SiO2 (45-52%) + Fe/Mg/Ca silicates",
+      "crystal_system": "Aggregate (Plagioclase/Pyroxene)",
+      "bc_zones": [
+        "intermontane",
+        "insular",
+        "coast",
+        "glacial_drift"
+      ],
+      "description": "A dense, dark-colored, fine-grained volcanic rock formed from rapid cooling of mafic lava. Extremely common across British Columbia's Chilcotin Plateau and volcanic belts.",
+      "special_features": "Often shows tiny gas bubbles (vesicles) or columnar jointing; may weakly attract a strong neodymium magnet.",
+      "similar_rocks": [
+        {
+          "name": "Limestone (Dark)",
+          "diff": "Limestone is softer (Mohs 3, easily scratched by a steel knife) and fizzes with vinegar/HCl; basalt scratches glass and does not fizz."
+        },
+        {
+          "name": "Hornfels",
+          "diff": "Hornfels breaks with a very sharp, splintery sub-conchoidal fracture and rings when struck; basalt often has small phenocrysts or vesicles."
+        },
+        {
+          "name": "Gabbro",
+          "diff": "Gabbro has the same dark composition but visible coarse interlocking crystals (phaneritic)."
+        }
+      ],
+      "economic_uses": "Crushed aggregate for roads and concrete, riprap, railroad ballast, and stone wool insulation."
+    },
+    {
+      "id": "granite",
+      "name": "Granite",
+      "scientific_name": "Felsic Intrusive Igneous Rock",
+      "category": "Igneous",
+      "mohs_min": 6.0,
+      "mohs_max": 7.0,
+      "hardness_label": "6.0 - 7.0",
+      "luster": [
+        "vitreous",
+        "dull"
+      ],
+      "grain_size": [
+        "phaneritic"
+      ],
+      "colors": [
+        "pink",
+        "white",
+        "grey",
+        "speckled"
+      ],
+      "rgb_prototypes": [
+        [
+          198,
+          175,
+          165
+        ],
+        [
+          175,
+          175,
+          175
+        ],
+        [
+          210,
+          155,
+          145
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "high",
+        "color_variance": "high",
+        "banding": false,
+        "specular": true
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "average",
+      "cleavage_fracture": "Irregular fracture across interlocking grains; flat feldspar cleavage flashes",
+      "composition": [
+        "Quartz (20-60%)",
+        "Potassium Feldspar (Orthoclase)",
+        "Plagioclase Feldspar",
+        "Biotite or Muscovite Mica"
+      ],
+      "chemical_formula": "SiO2 (>63%) + K/Na/Al silicates",
+      "crystal_system": "Aggregate (Quartz/Feldspar/Mica)",
+      "bc_zones": [
+        "coast",
+        "omineca",
+        "intermontane",
+        "glacial_drift"
+      ],
+      "description": "A coarse-grained, light-colored plutonic rock made of visible interlocking quartz, feldspar, and dark mica crystals. Forms the backbone of the BC Coast Mountains.",
+      "special_features": "Salt-and-pepper or pink-and-white speckled texture; glassy grey quartz grains mixed with blocky pink/white feldspar.",
+      "similar_rocks": [
+        {
+          "name": "Gneiss",
+          "diff": "Gneiss has the same minerals but arranged in distinct light-and-dark wavy bands (foliation); granite crystals are randomly oriented."
+        },
+        {
+          "name": "Granodiorite",
+          "diff": "Granodiorite has more white plagioclase than pink potassium feldspar and looks grayer overall."
+        },
+        {
+          "name": "Diorite",
+          "diff": "Diorite has little to no visible quartz and is roughly 50/50 black-and-white."
+        }
+      ],
+      "economic_uses": "Dimension stone, countertops, monuments, curbing, and high-durability construction aggregate."
+    },
+    {
+      "id": "granodiorite",
+      "name": "Granodiorite",
+      "scientific_name": "Intermediate-Felsic Plutonic Rock",
+      "category": "Igneous",
+      "mohs_min": 6.0,
+      "mohs_max": 6.5,
+      "hardness_label": "6.0 - 6.5",
+      "luster": [
+        "vitreous",
+        "dull"
+      ],
+      "grain_size": [
+        "phaneritic"
+      ],
+      "colors": [
+        "grey",
+        "white",
+        "speckled"
+      ],
+      "rgb_prototypes": [
+        [
+          155,
+          158,
+          160
+        ],
+        [
+          130,
+          134,
+          138
+        ],
+        [
+          180,
+          182,
+          180
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "high",
+        "color_variance": "high",
+        "banding": false,
+        "specular": true
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "average",
+      "cleavage_fracture": "Uneven fracture with flashing crystal faces",
+      "composition": [
+        "Plagioclase Feldspar",
+        "Quartz (>20%)",
+        "Biotite",
+        "Hornblende",
+        "Minor K-Feldspar"
+      ],
+      "chemical_formula": "SiO2 (60-68%) + Na/Ca/Al silicates",
+      "crystal_system": "Aggregate",
+      "bc_zones": [
+        "coast",
+        "omineca",
+        "intermontane",
+        "glacial_drift"
+      ],
+      "description": "A salt-and-pepper coarse-grained intrusive rock similar to granite but dominated by white plagioclase rather than pink feldspar. Extremely abundant in BC's Coast Plutonic Complex.",
+      "special_features": "Glassy quartz grains are visible among predominantly white feldspar and black hornblende/biotite specks.",
+      "similar_rocks": [
+        {
+          "name": "Granite",
+          "diff": "Granite typically has more pink potassium feldspar and fewer dark hornblende/biotite crystals."
+        },
+        {
+          "name": "Diorite",
+          "diff": "Diorite lacks visible glassy quartz and has a higher proportion of dark minerals."
+        }
+      ],
+      "economic_uses": "Crushed stone, road base, and building stone."
+    },
+    {
+      "id": "diorite",
+      "name": "Diorite",
+      "scientific_name": "Intermediate Intrusive Igneous Rock",
+      "category": "Igneous",
+      "mohs_min": 5.5,
+      "mohs_max": 6.5,
+      "hardness_label": "5.5 - 6.5",
+      "luster": [
+        "dull",
+        "vitreous"
+      ],
+      "grain_size": [
+        "phaneritic"
+      ],
+      "colors": [
+        "speckled",
+        "grey",
+        "black",
+        "white"
+      ],
+      "rgb_prototypes": [
+        [
+          110,
+          114,
+          118
+        ],
+        [
+          88,
+          92,
+          95
+        ],
+        [
+          140,
+          142,
+          145
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "high",
+        "color_variance": "high",
+        "banding": false,
+        "specular": true
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "weak",
+      "heft": "average",
+      "cleavage_fracture": "Uneven tough fracture",
+      "composition": [
+        "Plagioclase Feldspar",
+        "Hornblende",
+        "Biotite",
+        "Minor Pyroxene"
+      ],
+      "chemical_formula": "SiO2 (52-63%) + Ca/Na/Fe/Mg silicates",
+      "crystal_system": "Aggregate",
+      "bc_zones": [
+        "coast",
+        "intermontane",
+        "insular",
+        "glacial_drift"
+      ],
+      "description": "A classic 'salt-and-pepper' intrusive rock composed of roughly equal amounts of white plagioclase feldspar and black hornblende, with little or no quartz.",
+      "special_features": "High contrast black-and-white speckled appearance; very tough and hard to break.",
+      "similar_rocks": [
+        {
+          "name": "Granite",
+          "diff": "Granite has >20% glassy quartz and is lighter overall."
+        },
+        {
+          "name": "Gabbro",
+          "diff": "Gabbro is darker overall (>50% dark pyroxene/olivine) and noticeably heavier."
+        }
+      ],
+      "economic_uses": "Durable crushed stone, paving blocks, and historically used for carved stonework."
+    },
+    {
+      "id": "gabbro",
+      "name": "Gabbro",
+      "scientific_name": "Mafic Intrusive Igneous Rock",
+      "category": "Igneous",
+      "mohs_min": 5.5,
+      "mohs_max": 6.5,
+      "hardness_label": "5.5 - 6.5",
+      "luster": [
+        "dull",
+        "vitreous"
+      ],
+      "grain_size": [
+        "phaneritic"
+      ],
+      "colors": [
+        "black",
+        "dark_green",
+        "dark_grey"
+      ],
+      "rgb_prototypes": [
+        [
+          42,
+          48,
+          45
+        ],
+        [
+          58,
+          62,
+          56
+        ],
+        [
+          35,
+          38,
+          42
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "high",
+        "color_variance": "medium",
+        "banding": false,
+        "specular": true
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "weak",
+      "heft": "heavy",
+      "cleavage_fracture": "Uneven fracture with visible dark cleavage planes",
+      "composition": [
+        "Calcium-rich Plagioclase",
+        "Pyroxene (Augite)",
+        "Olivine",
+        "Hornblende"
+      ],
+      "chemical_formula": "SiO2 (45-52%) + Fe/Mg/Ca silicates",
+      "crystal_system": "Aggregate",
+      "bc_zones": [
+        "insular",
+        "coast",
+        "intermontane",
+        "glacial_drift"
+      ],
+      "description": "The coarse-grained intrusive equivalent of basalt. Dark grey, black, or dark greenish-black with interlocking visible crystals and noticeable heft.",
+      "special_features": "Feels heavier than granite; dark green-black pyroxene crystals glint under light.",
+      "similar_rocks": [
+        {
+          "name": "Basalt",
+          "diff": "Basalt is fine-grained (crystals too small to see without a lens); gabbro has coarse visible crystals."
+        },
+        {
+          "name": "Amphibolite",
+          "diff": "Amphibolite is metamorphic and usually shows aligned needle-like black hornblende crystals."
+        }
+      ],
+      "economic_uses": "Polished 'black granite' countertops, facing stone, and heavy construction aggregate."
+    },
+    {
+      "id": "rhyolite",
+      "name": "Rhyolite",
+      "scientific_name": "Felsic Extrusive Igneous Rock",
+      "category": "Igneous",
+      "mohs_min": 6.0,
+      "mohs_max": 7.0,
+      "hardness_label": "6.0 - 7.0",
+      "luster": [
+        "dull",
+        "earthy"
+      ],
+      "grain_size": [
+        "aphanitic",
+        "porphyritic"
+      ],
+      "colors": [
+        "pink",
+        "tan",
+        "light_grey",
+        "white"
+      ],
+      "rgb_prototypes": [
+        [
+          205,
+          178,
+          172
+        ],
+        [
+          195,
+          188,
+          178
+        ],
+        [
+          185,
+          160,
+          155
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "medium",
+        "color_variance": "low",
+        "banding": true,
+        "specular": false
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "average",
+      "cleavage_fracture": "Sub-conchoidal to uneven fracture",
+      "composition": [
+        "Quartz",
+        "Sanidine/Orthoclase Feldspar",
+        "Plagioclase",
+        "Biotite"
+      ],
+      "chemical_formula": "SiO2 (>69%) + K/Na/Al silicates",
+      "crystal_system": "Aggregate (Microcrystalline)",
+      "bc_zones": [
+        "intermontane",
+        "coast",
+        "omineca"
+      ],
+      "description": "The fine-grained volcanic equivalent of granite. Light-colored (pink, tan, pale grey), hard, and often showing subtle volcanic flow banding or tiny quartz phenocrysts.",
+      "special_features": "Scratches glass easily; may show flow bands or small cavities lined with tiny crystals.",
+      "similar_rocks": [
+        {
+          "name": "Limestone",
+          "diff": "Limestone is much softer (scratched by steel) and fizzes in acid."
+        },
+        {
+          "name": "Quartzite",
+          "diff": "Quartzite has a sugary, glassy fused-sand texture rather than a matte volcanic groundmass."
+        }
+      ],
+      "economic_uses": "Crushed aggregate, decorative landscaping stone, and occasionally tumbled for lapidary."
+    },
+    {
+      "id": "andesite",
+      "name": "Andesite",
+      "scientific_name": "Intermediate Extrusive Igneous Rock",
+      "category": "Igneous",
+      "mohs_min": 5.5,
+      "mohs_max": 6.5,
+      "hardness_label": "5.5 - 6.5",
+      "luster": [
+        "dull"
+      ],
+      "grain_size": [
+        "aphanitic",
+        "porphyritic"
+      ],
+      "colors": [
+        "grey",
+        "green_grey",
+        "brown"
+      ],
+      "rgb_prototypes": [
+        [
+          118,
+          122,
+          120
+        ],
+        [
+          100,
+          108,
+          102
+        ],
+        [
+          132,
+          126,
+          122
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "medium",
+        "color_variance": "medium",
+        "banding": false,
+        "specular": false
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "weak",
+      "heft": "average",
+      "cleavage_fracture": "Uneven to rough fracture",
+      "composition": [
+        "Plagioclase Feldspar",
+        "Hornblende",
+        "Pyroxene",
+        "Biotite"
+      ],
+      "chemical_formula": "SiO2 (57-63%) + Na/Ca/Fe/Mg silicates",
+      "crystal_system": "Aggregate",
+      "bc_zones": [
+        "intermontane",
+        "coast",
+        "insular"
+      ],
+      "description": "An intermediate medium-grey or greenish-grey volcanic rock very common in Cordilleran volcanic arcs. Frequently porphyritic with small white rectangular feldspar laths.",
+      "special_features": "Medium grey groundmass studded with white plagioclase or black needle-like hornblende phenocrysts.",
+      "similar_rocks": [
+        {
+          "name": "Basalt",
+          "diff": "Basalt is darker (charcoal black) and denser; andesite is medium grey and often shows white feldspar flecks."
+        },
+        {
+          "name": "Rhyolite",
+          "diff": "Rhyolite is noticeably lighter (pink/cream/pale grey) and contains visible quartz phenocrysts."
+        }
+      ],
+      "economic_uses": "Road aggregate, nonslip paving stone, and construction fill."
+    },
+    {
+      "id": "obsidian",
+      "name": "Obsidian",
+      "scientific_name": "Felsic Volcanic Glass",
+      "category": "Igneous",
+      "mohs_min": 5.0,
+      "mohs_max": 5.5,
+      "hardness_label": "5.0 - 5.5",
+      "luster": [
+        "vitreous"
+      ],
+      "grain_size": [
+        "glassy"
+      ],
+      "colors": [
+        "black",
+        "brown",
+        "mahogany"
+      ],
+      "rgb_prototypes": [
+        [
+          22,
+          24,
+          26
+        ],
+        [
+          38,
+          32,
+          30
+        ],
+        [
+          55,
+          32,
+          26
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "low",
+        "color_variance": "low",
+        "banding": false,
+        "specular": true
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "average",
+      "cleavage_fracture": "Pronounced curved conchoidal fracture with razor-sharp edges",
+      "composition": [
+        "Amorphous Silica Glass (>70% SiO2)"
+      ],
+      "chemical_formula": "SiO2 (Amorphous)",
+      "crystal_system": "Amorphous (Non-crystalline)",
+      "bc_zones": [
+        "intermontane",
+        "coast"
+      ],
+      "description": "Natural volcanic glass formed when silica-rich lava cools too rapidly for crystals to grow. Found in BC volcanic centers such as Mount Edziza and Anahim Peak.",
+      "special_features": "Mirror-like glassy shine, curved shell-like (conchoidal) fracture, translucent on very thin edges.",
+      "similar_rocks": [
+        {
+          "name": "Coal (Anthracite)",
+          "diff": "Coal is much lighter in heft, softer (Mohs 2-3), and leaves a black streak."
+        },
+        {
+          "name": "Chert / Flint",
+          "diff": "Chert has a waxy rather than mirror-glassy luster and is harder (Mohs 7)."
+        }
+      ],
+      "economic_uses": "Historically prized for stone tools and arrowheads; modern surgical scalpels and ornamental lapidary."
+    },
+    {
+      "id": "pumice",
+      "name": "Pumice",
+      "scientific_name": "Vesicular Felsic Volcanic Glass",
+      "category": "Igneous",
+      "mohs_min": 5.5,
+      "mohs_max": 6.0,
+      "hardness_label": "5.5 - 6.0 (fragile)",
+      "luster": [
+        "dull",
+        "silky"
+      ],
+      "grain_size": [
+        "glassy",
+        "aphanitic"
+      ],
+      "colors": [
+        "white",
+        "light_grey",
+        "tan"
+      ],
+      "rgb_prototypes": [
+        [
+          212,
+          208,
+          200
+        ],
+        [
+          188,
+          185,
+          180
+        ],
+        [
+          225,
+          220,
+          210
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "high",
+        "color_variance": "low",
+        "banding": false,
+        "specular": false
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "light",
+      "cleavage_fracture": "Irregular frothy fracture",
+      "composition": [
+        "Volcanic Glass",
+        "Trapped Gas Vesicles"
+      ],
+      "chemical_formula": "SiO2 (Vesicular Amorphous)",
+      "crystal_system": "Amorphous",
+      "bc_zones": [
+        "coast",
+        "intermontane"
+      ],
+      "description": "A frothy, extremely lightweight volcanic rock packed with microscopic gas bubbles. So light that dry pieces often float on water.",
+      "special_features": "Feather-light heft, abrasive feel, visible sponge-like vesicles; floats in water.",
+      "similar_rocks": [
+        {
+          "name": "Scoria",
+          "diff": "Scoria is dark red/black, denser, has larger thick-walled vesicles, and sinks in water."
+        },
+        {
+          "name": "Tuff",
+          "diff": "Tuff is compacted volcanic ash that feels chalkier and heavier, and does not float."
+        }
+      ],
+      "economic_uses": "Lightweight concrete aggregate, horticultural soil aeration, abrasives, and stone-washing denim."
+    },
+    {
+      "id": "pegmatite",
+      "name": "Pegmatite",
+      "scientific_name": "Extremely Coarse-Grained Igneous Rock",
+      "category": "Igneous",
+      "mohs_min": 6.0,
+      "mohs_max": 7.0,
+      "hardness_label": "6.0 - 7.0",
+      "luster": [
+        "vitreous",
+        "pearly"
+      ],
+      "grain_size": [
+        "phaneritic"
+      ],
+      "colors": [
+        "white",
+        "pink",
+        "grey",
+        "speckled"
+      ],
+      "rgb_prototypes": [
+        [
+          218,
+          205,
+          198
+        ],
+        [
+          202,
+          182,
+          175
+        ],
+        [
+          230,
+          226,
+          220
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "high",
+        "color_variance": "high",
+        "banding": false,
+        "specular": true
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "average",
+      "cleavage_fracture": "Large flat feldspar cleavage surfaces and flaky mica books",
+      "composition": [
+        "Giant Quartz Crystals",
+        "Feldspar",
+        "Muscovite/Biotite Books",
+        "Occasional Tourmaline/Beryl/Garnet"
+      ],
+      "chemical_formula": "SiO2 + K/Na/Al/Li/Be silicates",
+      "crystal_system": "Aggregate (Macro-crystalline)",
+      "bc_zones": [
+        "omineca",
+        "coast"
+      ],
+      "description": "An igneous rock with exceptionally large interlocking crystals (often >2.5 cm across), formed from late-stage water-rich magma pockets.",
+      "special_features": "Huge shiny mica sheets ('books'), blocky feldspar faces, and occasional gem-quality accessory minerals.",
+      "similar_rocks": [
+        {
+          "name": "Granite",
+          "diff": "Granite has similar minerals, but crystals are typically 2-10 mm rather than several centimeters wide."
+        }
+      ],
+      "economic_uses": "Primary source of lithium, beryllium, rare-earth elements, sheet mica, and collectible gemstones."
+    },
+    {
+      "id": "peridotite",
+      "name": "Peridotite",
+      "scientific_name": "Ultramafic Intrusive Igneous Rock",
+      "category": "Igneous",
+      "mohs_min": 6.5,
+      "mohs_max": 7.0,
+      "hardness_label": "6.5 - 7.0",
+      "luster": [
+        "vitreous",
+        "dull"
+      ],
+      "grain_size": [
+        "phaneritic"
+      ],
+      "colors": [
+        "green",
+        "olive",
+        "dark_green"
+      ],
+      "rgb_prototypes": [
+        [
+          92,
+          112,
+          62
+        ],
+        [
+          75,
+          92,
+          52
+        ],
+        [
+          115,
+          130,
+          75
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "high",
+        "color_variance": "medium",
+        "banding": false,
+        "specular": true
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "weak",
+      "heft": "heavy",
+      "cleavage_fracture": "Granular sugary fracture",
+      "composition": [
+        "Olivine (>40%)",
+        "Orthopyroxene",
+        "Clinopyroxene",
+        "Chromite"
+      ],
+      "chemical_formula": "(Mg,Fe)2SiO4 dominant",
+      "crystal_system": "Aggregate (Orthorhombic Olivine)",
+      "bc_zones": [
+        "intermontane",
+        "omineca"
+      ],
+      "description": "A dense, olive-green ultramafic rock originating from Earth's upper mantle. Found as mantle xenoliths in BC basalts and in ophiolite terranes.",
+      "special_features": "Distinctive olive-green sugary olivine grains; noticeably heavy; weathers to a rusty-orange rind.",
+      "similar_rocks": [
+        {
+          "name": "Serpentinite",
+          "diff": "Serpentinite is much softer (Mohs 3-4, scratched by a knife) and feels waxy or soapy."
+        },
+        {
+          "name": "Epidote",
+          "diff": "Epidote is pistachio-green and forms prismatic crystals in veins rather than granular mantle rock."
+        }
+      ],
+      "economic_uses": "Host rock for chromite, nickel, platinum-group metals, and carbon-capture mineralization research."
+    },
+    {
+      "id": "limestone",
+      "name": "Limestone",
+      "scientific_name": "Carbonate Sedimentary Rock",
+      "category": "Sedimentary",
+      "mohs_min": 3.0,
+      "mohs_max": 3.5,
+      "hardness_label": "3.0 - 3.5",
+      "luster": [
+        "dull",
+        "earthy"
+      ],
+      "grain_size": [
+        "aphanitic",
+        "clastic_fine"
+      ],
+      "colors": [
+        "grey",
+        "tan",
+        "cream",
+        "dark_grey"
+      ],
+      "rgb_prototypes": [
+        [
+          165,
+          162,
+          154
+        ],
+        [
+          198,
+          190,
+          172
+        ],
+        [
+          115,
+          116,
+          114
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "low",
+        "color_variance": "low",
+        "banding": false,
+        "specular": false
+      },
+      "streak": "white",
+      "acid_reaction": "strong",
+      "magnetic": "none",
+      "heft": "average",
+      "cleavage_fracture": "Sub-conchoidal to earthy fracture",
+      "composition": [
+        "Calcite (CaCO3)",
+        "Minor Aragonite/Clay/Fossil Fragments"
+      ],
+      "chemical_formula": "CaCO3",
+      "crystal_system": "Trigonal (Calcite aggregate)",
+      "bc_zones": [
+        "foreland",
+        "intermontane",
+        "insular",
+        "omineca"
+      ],
+      "description": "A sedimentary rock composed mainly of calcium carbonate, formed in shallow marine seas. Common in the Rocky Mountains, Cache Creek terrane, and Vancouver Island.",
+      "special_features": "Fizzes vigorously with cold dilute acid or vinegar; easily scratched by a steel knife blade; often contains marine fossils.",
+      "similar_rocks": [
+        {
+          "name": "Basalt",
+          "diff": "Dark limestone is easily scratched by steel and fizzes in acid; basalt is harder than steel and never fizzes."
+        },
+        {
+          "name": "Dolostone",
+          "diff": "Dolostone is slightly harder (3.5-4) and only fizzes weakly after scratching it into powder."
+        },
+        {
+          "name": "Marble",
+          "diff": "Marble is metamorphosed limestone with visible sparkling recrystallized calcite crystals."
+        }
+      ],
+      "economic_uses": "Portland cement manufacturing, agricultural lime, steelmaking flux, and crushed aggregate."
+    },
+    {
+      "id": "dolostone",
+      "name": "Dolostone",
+      "scientific_name": "Magnesium Carbonate Sedimentary Rock",
+      "category": "Sedimentary",
+      "mohs_min": 3.5,
+      "mohs_max": 4.0,
+      "hardness_label": "3.5 - 4.0",
+      "luster": [
+        "dull",
+        "pearly"
+      ],
+      "grain_size": [
+        "aphanitic",
+        "crystalline"
+      ],
+      "colors": [
+        "tan",
+        "buff",
+        "grey",
+        "pink"
+      ],
+      "rgb_prototypes": [
+        [
+          192,
+          178,
+          155
+        ],
+        [
+          160,
+          155,
+          148
+        ],
+        [
+          204,
+          188,
+          172
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "medium",
+        "color_variance": "low",
+        "banding": false,
+        "specular": false
+      },
+      "streak": "white",
+      "acid_reaction": "weak_powder",
+      "magnetic": "none",
+      "heft": "average",
+      "cleavage_fracture": "Blocky to sub-conchoidal fracture",
+      "composition": [
+        "Dolomite (CaMg(CO3)2)",
+        "Minor Calcite"
+      ],
+      "chemical_formula": "CaMg(CO3)2",
+      "crystal_system": "Trigonal",
+      "bc_zones": [
+        "foreland",
+        "omineca"
+      ],
+      "description": "A carbonate sedimentary rock composed of dolomite. Abundant in the Canadian Rockies, often weathering to a characteristic buff or tan 'elephant-skin' surface.",
+      "special_features": "Does not fizz readily on a solid surface with cold vinegar, but fizzes weakly when scratched into a fine powder first.",
+      "similar_rocks": [
+        {
+          "name": "Limestone",
+          "diff": "Limestone fizzes immediately on an unscratched surface; dolostone requires powdering to fizz."
+        }
+      ],
+      "economic_uses": "Crushed aggregate, magnesium extraction, glassmaking, and refractory brick."
+    },
+    {
+      "id": "sandstone",
+      "name": "Sandstone",
+      "scientific_name": "Clastic Sedimentary Rock",
+      "category": "Sedimentary",
+      "mohs_min": 6.0,
+      "mohs_max": 7.0,
+      "hardness_label": "6.0 - 7.0 (grains)",
+      "luster": [
+        "dull",
+        "earthy"
+      ],
+      "grain_size": [
+        "clastic_coarse",
+        "clastic_fine"
+      ],
+      "colors": [
+        "tan",
+        "brown",
+        "red",
+        "grey",
+        "yellow"
+      ],
+      "rgb_prototypes": [
+        [
+          196,
+          172,
+          134
+        ],
+        [
+          175,
+          128,
+          96
+        ],
+        [
+          168,
+          160,
+          144
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "high",
+        "color_variance": "medium",
+        "banding": true,
+        "specular": false
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "average",
+      "cleavage_fracture": "Breaks around individual sand grains, leaving a gritty feel",
+      "composition": [
+        "Quartz Sand Grains",
+        "Feldspar",
+        "Silica, Calcite, or Iron Oxide Cement"
+      ],
+      "chemical_formula": "SiO2 clasts + variable cement",
+      "crystal_system": "Clastic Aggregate",
+      "bc_zones": [
+        "foreland",
+        "insular",
+        "intermontane",
+        "glacial_drift"
+      ],
+      "description": "A clastic sedimentary rock made of cemented sand-sized grains (0.06-2 mm). Feels distinctly gritty like sandpaper and frequently shows visible bedding layers.",
+      "special_features": "Visible rounded or angular sand grains; feels gritty to the touch; breaks around grains rather than through them.",
+      "similar_rocks": [
+        {
+          "name": "Quartzite",
+          "diff": "Quartzite is metamorphosed sandstone\u2014fractures cut straight THROUGH fused quartz grains, leaving a smooth glassy break instead of a gritty surface."
+        },
+        {
+          "name": "Siltstone",
+          "diff": "Siltstone grains are too fine to see with the naked eye."
+        }
+      ],
+      "economic_uses": "Building stone, flagstones, glass sand (pure quartz arenite), and oil/gas reservoirs."
+    },
+    {
+      "id": "shale",
+      "name": "Shale",
+      "scientific_name": "Fissile Fine-Grained Clastic Rock",
+      "category": "Sedimentary",
+      "mohs_min": 2.0,
+      "mohs_max": 3.0,
+      "hardness_label": "2.0 - 3.0",
+      "luster": [
+        "dull",
+        "earthy"
+      ],
+      "grain_size": [
+        "clastic_fine",
+        "foliated"
+      ],
+      "colors": [
+        "dark_grey",
+        "black",
+        "brown",
+        "red"
+      ],
+      "rgb_prototypes": [
+        [
+          82,
+          84,
+          88
+        ],
+        [
+          58,
+          60,
+          62
+        ],
+        [
+          118,
+          96,
+          86
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "medium",
+        "color_variance": "low",
+        "banding": true,
+        "specular": false
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "average",
+      "cleavage_fracture": "Fissile\u2014splits easily into thin, fragile flat chips",
+      "composition": [
+        "Clay Minerals (Illite, Kaolinite)",
+        "Fine Quartz Silt",
+        "Organic Matter"
+      ],
+      "chemical_formula": "Hydrous Al silicates + SiO2",
+      "crystal_system": "Clastic Aggregate",
+      "bc_zones": [
+        "foreland",
+        "intermontane",
+        "insular"
+      ],
+      "description": "A soft, very fine-grained sedimentary rock formed from compacted mud and clay. Splits along thin flat bedding planes and smells earthy when damp.",
+      "special_features": "Easily scratched by a knife or fingernail; splits into thin brittle flakes; smells like wet mud when breathed on.",
+      "similar_rocks": [
+        {
+          "name": "Slate",
+          "diff": "Slate is harder, denser, rings with a clear tone when tapped, and has a slight silky sheen."
+        },
+        {
+          "name": "Siltstone",
+          "diff": "Siltstone is slightly grittier and breaks into blocky chunks rather than thin fissile sheets."
+        }
+      ],
+      "economic_uses": "Brick and ceramic clay source, cement additive, and unconventional natural gas source rock."
+    },
+    {
+      "id": "siltstone",
+      "name": "Siltstone",
+      "scientific_name": "Fine Clastic Sedimentary Rock",
+      "category": "Sedimentary",
+      "mohs_min": 3.0,
+      "mohs_max": 4.5,
+      "hardness_label": "3.0 - 4.5",
+      "luster": [
+        "dull",
+        "earthy"
+      ],
+      "grain_size": [
+        "clastic_fine"
+      ],
+      "colors": [
+        "grey",
+        "tan",
+        "brown",
+        "red"
+      ],
+      "rgb_prototypes": [
+        [
+          136,
+          132,
+          124
+        ],
+        [
+          156,
+          138,
+          118
+        ],
+        [
+          110,
+          112,
+          112
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "medium",
+        "color_variance": "low",
+        "banding": true,
+        "specular": false
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "average",
+      "cleavage_fracture": "Blocky or slabby fracture",
+      "composition": [
+        "Quartz Silt",
+        "Clay Minerals",
+        "Mica Flakes"
+      ],
+      "chemical_formula": "SiO2 + Al silicates",
+      "crystal_system": "Clastic Aggregate",
+      "bc_zones": [
+        "foreland",
+        "intermontane",
+        "omineca"
+      ],
+      "description": "A sedimentary rock coarser than shale but finer than sandstone. Grains are barely visible, yet it feels subtly gritty rather than smooth.",
+      "special_features": "Breaks into blocky slabs rather than paper-thin flakes; subtle grit detectable on a clean surface.",
+      "similar_rocks": [
+        {
+          "name": "Shale",
+          "diff": "Shale splits into thin fragile sheets and feels smooth/clayey."
+        },
+        {
+          "name": "Sandstone",
+          "diff": "Sandstone has clearly visible individual sand grains."
+        }
+      ],
+      "economic_uses": "Local fill material and occasional flagstone."
+    },
+    {
+      "id": "conglomerate",
+      "name": "Conglomerate",
+      "scientific_name": "Coarse Rounded-Clast Sedimentary Rock",
+      "category": "Sedimentary",
+      "mohs_min": 5.0,
+      "mohs_max": 7.0,
+      "hardness_label": "Variable (3 - 7)",
+      "luster": [
+        "dull"
+      ],
+      "grain_size": [
+        "clastic_coarse"
+      ],
+      "colors": [
+        "multi",
+        "brown",
+        "grey",
+        "tan"
+      ],
+      "rgb_prototypes": [
+        [
+          148,
+          136,
+          122
+        ],
+        [
+          132,
+          124,
+          116
+        ],
+        [
+          165,
+          148,
+          128
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "high",
+        "color_variance": "high",
+        "banding": false,
+        "specular": false
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "average",
+      "cleavage_fracture": "Irregular fracture around or across pebbles",
+      "composition": [
+        "Rounded Pebbles/Cobbles (>2 mm)",
+        "Sand/Silt Matrix",
+        "Silica or Carbonate Cement"
+      ],
+      "chemical_formula": "Mixed rock clasts",
+      "crystal_system": "Clastic Aggregate",
+      "bc_zones": [
+        "foreland",
+        "intermontane",
+        "insular",
+        "glacial_drift"
+      ],
+      "description": "A coarse sedimentary rock composed of rounded, water-worn pebbles and cobbles cemented together in a sandy matrix\u2014like natural concrete.",
+      "special_features": "Unmistakable rounded gravel-sized pebbles embedded in finer rock matrix.",
+      "similar_rocks": [
+        {
+          "name": "Breccia",
+          "diff": "Breccia has sharp, angular broken fragments instead of smooth rounded pebbles."
+        }
+      ],
+      "economic_uses": "Aggregate, decorative stone, and occasionally hosts placer gold or uranium deposits."
+    },
+    {
+      "id": "breccia",
+      "name": "Breccia",
+      "scientific_name": "Coarse Angular-Clast Rock",
+      "category": "Sedimentary",
+      "mohs_min": 4.0,
+      "mohs_max": 7.0,
+      "hardness_label": "Variable (4 - 7)",
+      "luster": [
+        "dull"
+      ],
+      "grain_size": [
+        "clastic_coarse"
+      ],
+      "colors": [
+        "multi",
+        "grey",
+        "brown",
+        "red"
+      ],
+      "rgb_prototypes": [
+        [
+          138,
+          125,
+          118
+        ],
+        [
+          156,
+          115,
+          102
+        ],
+        [
+          118,
+          118,
+          122
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "high",
+        "color_variance": "high",
+        "banding": false,
+        "specular": false
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "average",
+      "cleavage_fracture": "Irregular fracture",
+      "composition": [
+        "Angular Rock Fragments (>2 mm)",
+        "Mineral/Fine Matrix"
+      ],
+      "chemical_formula": "Mixed angular clasts",
+      "crystal_system": "Clastic/Tectonic Aggregate",
+      "bc_zones": [
+        "intermontane",
+        "omineca",
+        "foreland"
+      ],
+      "description": "A rock composed of sharp, angular broken fragments cemented together by mineral growth or fine sediment. Forms from landslides, fault zones, or volcanic explosions.",
+      "special_features": "Jagged, unrounded clasts contrasting with the surrounding cement.",
+      "similar_rocks": [
+        {
+          "name": "Conglomerate",
+          "diff": "Conglomerate clasts are smooth and rounded by water transport."
+        }
+      ],
+      "economic_uses": "Architectural decorative stone and key exploration indicator for hydrothermal ore deposits."
+    },
+    {
+      "id": "chert",
+      "name": "Chert / Flint",
+      "scientific_name": "Microcrystalline Silica Sedimentary Rock",
+      "category": "Sedimentary",
+      "mohs_min": 6.5,
+      "mohs_max": 7.0,
+      "hardness_label": "6.5 - 7.0",
+      "luster": [
+        "waxy",
+        "dull"
+      ],
+      "grain_size": [
+        "aphanitic",
+        "glassy"
+      ],
+      "colors": [
+        "grey",
+        "black",
+        "tan",
+        "brown",
+        "white"
+      ],
+      "rgb_prototypes": [
+        [
+          112,
+          110,
+          106
+        ],
+        [
+          66,
+          64,
+          62
+        ],
+        [
+          176,
+          164,
+          144
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "low",
+        "color_variance": "low",
+        "banding": false,
+        "specular": true
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "average",
+      "cleavage_fracture": "Smooth curved conchoidal fracture with sharp edges",
+      "composition": [
+        "Microcrystalline Quartz (SiO2)"
+      ],
+      "chemical_formula": "SiO2",
+      "crystal_system": "Trigonal (Cryptocrystalline)",
+      "bc_zones": [
+        "intermontane",
+        "foreland",
+        "insular",
+        "glacial_drift"
+      ],
+      "description": "An extremely hard, dense, smooth rock made of microscopic quartz crystals. Breaks with curved, razor-sharp edges and has a subtle waxy sheen.",
+      "special_features": "Easily scratches glass and steel; produces sparks when struck with high-carbon steel; waxy luster with conchoidal fracture.",
+      "similar_rocks": [
+        {
+          "name": "Obsidian",
+          "diff": "Obsidian has a bright mirror-glass shine and is slightly softer (Mohs 5.5); chert looks waxy/matte and is Mohs 7."
+        },
+        {
+          "name": "Limestone",
+          "diff": "Limestone is scratched easily by a steel knife and fizzes in vinegar."
+        }
+      ],
+      "economic_uses": "Historically essential for arrowheads and fire-starting; modern gravel and abrasive media."
+    },
+    {
+      "id": "coal",
+      "name": "Coal",
+      "scientific_name": "Organic Carbonaceous Sedimentary Rock",
+      "category": "Sedimentary",
+      "mohs_min": 1.5,
+      "mohs_max": 3.0,
+      "hardness_label": "1.5 - 3.0",
+      "luster": [
+        "dull",
+        "submetallic",
+        "vitreous"
+      ],
+      "grain_size": [
+        "aphanitic",
+        "glassy"
+      ],
+      "colors": [
+        "black"
+      ],
+      "rgb_prototypes": [
+        [
+          26,
+          26,
+          28
+        ],
+        [
+          42,
+          42,
+          45
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "medium",
+        "color_variance": "low",
+        "banding": true,
+        "specular": true
+      },
+      "streak": "black",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "light",
+      "cleavage_fracture": "Blocky to conchoidal fracture",
+      "composition": [
+        "Carbon (50-95%)",
+        "Hydrocarbons",
+        "Trace Sulfur/Ash"
+      ],
+      "chemical_formula": "C + H/O/N/S organics",
+      "crystal_system": "Amorphous Organic",
+      "bc_zones": [
+        "foreland",
+        "insular",
+        "intermontane"
+      ],
+      "description": "A combustible black sedimentary rock formed from compressed ancient plant matter. Found in northeastern BC (Peace River coalfield), Elk Valley, and Vancouver Island.",
+      "special_features": "Unusually lightweight in the hand; leaves a dark black/brownish-black streak; soft.",
+      "similar_rocks": [
+        {
+          "name": "Obsidian",
+          "diff": "Obsidian is much harder (Mohs 5.5), heavier, and has a white streak."
+        },
+        {
+          "name": "Basalt",
+          "diff": "Basalt is heavy, hard (Mohs 6), and does not leave a black streak."
+        }
+      ],
+      "economic_uses": "Metallurgical coking coal for steel production and thermal energy generation."
+    },
+    {
+      "id": "slate",
+      "name": "Slate",
+      "scientific_name": "Low-Grade Foliated Metamorphic Rock",
+      "category": "Metamorphic",
+      "mohs_min": 3.0,
+      "mohs_max": 4.0,
+      "hardness_label": "3.0 - 4.0",
+      "luster": [
+        "dull",
+        "silky"
+      ],
+      "grain_size": [
+        "foliated",
+        "aphanitic"
+      ],
+      "colors": [
+        "dark_grey",
+        "black",
+        "green_grey",
+        "purple"
+      ],
+      "rgb_prototypes": [
+        [
+          76,
+          82,
+          88
+        ],
+        [
+          92,
+          98,
+          95
+        ],
+        [
+          64,
+          68,
+          74
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "low",
+        "color_variance": "low",
+        "banding": true,
+        "specular": false
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "average",
+      "cleavage_fracture": "Slaty cleavage\u2014splits into very flat, smooth durable sheets",
+      "composition": [
+        "Microscopic Mica",
+        "Chlorite",
+        "Quartz"
+      ],
+      "chemical_formula": "Al/K/Mg/Fe silicates + SiO2",
+      "crystal_system": "Foliated Aggregate",
+      "bc_zones": [
+        "omineca",
+        "foreland",
+        "intermontane"
+      ],
+      "description": "A fine-grained metamorphic rock formed from shale under low-grade pressure. Splits into remarkably flat, smooth, durable sheets that ring when tapped.",
+      "special_features": "Flat planar cleavage, harder than shale, emits a clear ringing sound when struck gently.",
+      "similar_rocks": [
+        {
+          "name": "Shale",
+          "diff": "Shale is softer, crumbles easily, smells like mud when wet, and makes a dull thud when tapped."
+        },
+        {
+          "name": "Phyllite",
+          "diff": "Phyllite has a noticeable satiny/silvery sheen and often wrinkled surfaces."
+        }
+      ],
+      "economic_uses": "Roofing tiles, billiard table beds, flooring, and chalkboards."
+    },
+    {
+      "id": "phyllite",
+      "name": "Phyllite",
+      "scientific_name": "Low-to-Medium Grade Foliated Metamorphic Rock",
+      "category": "Metamorphic",
+      "mohs_min": 2.5,
+      "mohs_max": 4.0,
+      "hardness_label": "2.5 - 4.0",
+      "luster": [
+        "silky",
+        "pearly"
+      ],
+      "grain_size": [
+        "foliated"
+      ],
+      "colors": [
+        "silver",
+        "grey",
+        "green_grey"
+      ],
+      "rgb_prototypes": [
+        [
+          138,
+          144,
+          146
+        ],
+        [
+          116,
+          126,
+          122
+        ],
+        [
+          158,
+          162,
+          164
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "medium",
+        "color_variance": "low",
+        "banding": true,
+        "specular": true
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "average",
+      "cleavage_fracture": "Wavy or crinkled foliated cleavage",
+      "composition": [
+        "Fine Muscovite/Sericite",
+        "Quartz",
+        "Chlorite"
+      ],
+      "chemical_formula": "K/Al/Mg silicates + SiO2",
+      "crystal_system": "Foliated Aggregate",
+      "bc_zones": [
+        "omineca",
+        "intermontane",
+        "coast"
+      ],
+      "description": "Metamorphic grade between slate and schist. Fine mica grains give it a distinctive silvery, satiny sheen, often with tiny wavy wrinkles (crenulations).",
+      "special_features": "Silky metallic-like sheen on flat or crinkled surfaces, without individual large visible mica flakes.",
+      "similar_rocks": [
+        {
+          "name": "Slate",
+          "diff": "Slate is duller and flatter without the satiny sheen."
+        },
+        {
+          "name": "Schist",
+          "diff": "Schist has clearly visible, sparkly individual mica flakes."
+        }
+      ],
+      "economic_uses": "Landscaping stone and crushed fill."
+    },
+    {
+      "id": "schist",
+      "name": "Schist",
+      "scientific_name": "Medium-Grade Foliated Metamorphic Rock",
+      "category": "Metamorphic",
+      "mohs_min": 3.5,
+      "mohs_max": 5.0,
+      "hardness_label": "3.5 - 5.0",
+      "luster": [
+        "pearly",
+        "silky",
+        "submetallic"
+      ],
+      "grain_size": [
+        "foliated",
+        "phaneritic"
+      ],
+      "colors": [
+        "silver",
+        "grey",
+        "black",
+        "green"
+      ],
+      "rgb_prototypes": [
+        [
+          132,
+          134,
+          138
+        ],
+        [
+          98,
+          102,
+          106
+        ],
+        [
+          112,
+          124,
+          108
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "high",
+        "color_variance": "medium",
+        "banding": true,
+        "specular": true
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "average",
+      "cleavage_fracture": "Schistose foliation\u2014splits along sparkly mica-rich layers",
+      "composition": [
+        "Muscovite/Biotite Mica",
+        "Quartz",
+        "Feldspar",
+        "Often Garnet or Chlorite"
+      ],
+      "chemical_formula": "K/Al/Fe/Mg silicates + SiO2",
+      "crystal_system": "Foliated Aggregate",
+      "bc_zones": [
+        "omineca",
+        "coast",
+        "glacial_drift"
+      ],
+      "description": "A strongly foliated metamorphic rock packed with visible, aligned shiny mica flakes that sparkle brightly in sunlight. Often hosts red garnet crystals in BC's Omineca Belt.",
+      "special_features": "Visible glittery flakes of silver muscovite or black biotite aligned in wavy layers; may flake under a fingernail.",
+      "similar_rocks": [
+        {
+          "name": "Gneiss",
+          "diff": "Gneiss has thick alternating light-and-dark mineral bands and is much harder and less flaky."
+        },
+        {
+          "name": "Phyllite",
+          "diff": "Phyllite's sheen comes from microscopic mica rather than distinct visible flakes."
+        }
+      ],
+      "economic_uses": "Decorative stone, garden walls, and host rock for garnet and gold veins."
+    },
+    {
+      "id": "gneiss",
+      "name": "Gneiss",
+      "scientific_name": "High-Grade Banded Metamorphic Rock",
+      "category": "Metamorphic",
+      "mohs_min": 6.0,
+      "mohs_max": 7.0,
+      "hardness_label": "6.0 - 7.0",
+      "luster": [
+        "vitreous",
+        "dull"
+      ],
+      "grain_size": [
+        "foliated",
+        "phaneritic"
+      ],
+      "colors": [
+        "grey",
+        "white",
+        "black",
+        "pink",
+        "speckled"
+      ],
+      "rgb_prototypes": [
+        [
+          148,
+          146,
+          148
+        ],
+        [
+          112,
+          114,
+          118
+        ],
+        [
+          176,
+          164,
+          160
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "high",
+        "color_variance": "high",
+        "banding": true,
+        "specular": true
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "average",
+      "cleavage_fracture": "Irregular, does not split easily into thin sheets",
+      "composition": [
+        "Quartz",
+        "Feldspar",
+        "Biotite",
+        "Hornblende"
+      ],
+      "chemical_formula": "SiO2 + K/Na/Ca/Fe/Mg silicates",
+      "crystal_system": "Banded Aggregate",
+      "bc_zones": [
+        "omineca",
+        "coast",
+        "glacial_drift"
+      ],
+      "description": "A high-grade metamorphic rock characterized by distinct alternating light (quartz/feldspar) and dark (biotite/hornblende) bands, often folded into dramatic swirls.",
+      "special_features": "Zebra-like light and dark compositional banding; very hard and tough (scratches glass).",
+      "similar_rocks": [
+        {
+          "name": "Granite",
+          "diff": "Granite has the same minerals but randomly distributed with no banding or alignment."
+        },
+        {
+          "name": "Schist",
+          "diff": "Schist is mica-rich, sparkly, and splits easily into sheets; gneiss is hard and blocky."
+        }
+      ],
+      "economic_uses": "Dimension stone, crushed aggregate, curbing, and gravestones."
+    },
+    {
+      "id": "marble",
+      "name": "Marble",
+      "scientific_name": "Recrystallized Carbonate Metamorphic Rock",
+      "category": "Metamorphic",
+      "mohs_min": 3.0,
+      "mohs_max": 4.0,
+      "hardness_label": "3.0 - 4.0",
+      "luster": [
+        "vitreous",
+        "pearly"
+      ],
+      "grain_size": [
+        "crystalline",
+        "phaneritic"
+      ],
+      "colors": [
+        "white",
+        "grey",
+        "pink",
+        "cream"
+      ],
+      "rgb_prototypes": [
+        [
+          232,
+          230,
+          226
+        ],
+        [
+          208,
+          206,
+          204
+        ],
+        [
+          224,
+          212,
+          208
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "medium",
+        "color_variance": "low",
+        "banding": true,
+        "specular": true
+      },
+      "streak": "white",
+      "acid_reaction": "strong",
+      "magnetic": "none",
+      "heft": "average",
+      "cleavage_fracture": "Sugary interlocking calcite cleavage sparkle",
+      "composition": [
+        "Recrystallized Calcite (CaCO3)",
+        "Occasional Dolomite/Graphite Veins"
+      ],
+      "chemical_formula": "CaCO3",
+      "crystal_system": "Trigonal (Recrystallized)",
+      "bc_zones": [
+        "omineca",
+        "insular",
+        "coast",
+        "intermontane"
+      ],
+      "description": "Metamorphosed limestone made of interlocking sugary calcite crystals. Soft enough to scratch with a steel knife and fizzes vigorously in vinegar.",
+      "special_features": "Sparkling sugary white or veined texture, Mohs 3 hardness, strong acid fizz.",
+      "similar_rocks": [
+        {
+          "name": "Quartzite",
+          "diff": "Quartzite looks very similar to white marble but is Mohs 7 (scratches glass easily) and NEVER fizzes in acid."
+        },
+        {
+          "name": "Milky Quartz",
+          "diff": "Quartz scratches glass and does not fizz; marble is scratched by a steel blade and fizzes."
+        }
+      ],
+      "economic_uses": "Sculpture, architectural stone, flooring, and high-purity calcium carbonate filler."
+    },
+    {
+      "id": "quartzite",
+      "name": "Quartzite",
+      "scientific_name": "Metamorphosed Quartz Sandstone",
+      "category": "Metamorphic",
+      "mohs_min": 7.0,
+      "mohs_max": 7.0,
+      "hardness_label": "7.0",
+      "luster": [
+        "vitreous",
+        "waxy"
+      ],
+      "grain_size": [
+        "crystalline",
+        "aphanitic"
+      ],
+      "colors": [
+        "white",
+        "grey",
+        "pink",
+        "tan",
+        "purple"
+      ],
+      "rgb_prototypes": [
+        [
+          215,
+          212,
+          206
+        ],
+        [
+          192,
+          182,
+          174
+        ],
+        [
+          174,
+          172,
+          168
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "low",
+        "color_variance": "low",
+        "banding": false,
+        "specular": true
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "average",
+      "cleavage_fracture": "Splintery to conchoidal fracture cutting straight THROUGH grains",
+      "composition": [
+        "Fused Quartz Grains (>90% SiO2)"
+      ],
+      "chemical_formula": "SiO2",
+      "crystal_system": "Trigonal (Fused Aggregate)",
+      "bc_zones": [
+        "foreland",
+        "omineca",
+        "intermontane",
+        "glacial_drift"
+      ],
+      "description": "An exceptionally hard, tough metamorphic rock formed when quartz sandstone is recrystallized under heat and pressure. Extremely common as smooth river cobbles in BC glacial till.",
+      "special_features": "Sugary-glassy sheen, easily scratches glass and steel, fractures smoothly through grains.",
+      "similar_rocks": [
+        {
+          "name": "Marble",
+          "diff": "Marble is scratched by a steel blade and fizzes in vinegar; quartzite scratches steel and never fizzes."
+        },
+        {
+          "name": "Sandstone",
+          "diff": "Sandstone feels gritty like sandpaper and breaks around grains; quartzite breaks smoothly across fused grains."
+        }
+      ],
+      "economic_uses": "Railroad ballast, high-wear aggregate, countertops, and industrial silica source."
+    },
+    {
+      "id": "serpentinite",
+      "name": "Serpentinite",
+      "scientific_name": "Hydrothermally Altered Ultramafic Rock",
+      "category": "Metamorphic",
+      "mohs_min": 2.5,
+      "mohs_max": 4.5,
+      "hardness_label": "2.5 - 4.5",
+      "luster": [
+        "waxy",
+        "resinous",
+        "silky"
+      ],
+      "grain_size": [
+        "aphanitic",
+        "massive"
+      ],
+      "colors": [
+        "green",
+        "dark_green",
+        "olive",
+        "black"
+      ],
+      "rgb_prototypes": [
+        [
+          76,
+          108,
+          72
+        ],
+        [
+          52,
+          78,
+          56
+        ],
+        [
+          104,
+          128,
+          88
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "medium",
+        "color_variance": "medium",
+        "banding": false,
+        "specular": true
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "weak",
+      "heft": "average",
+      "cleavage_fracture": "Slick, waxy, scaly or splintery fracture",
+      "composition": [
+        "Serpentine Group (Antigorite, Lizardite, Chrysotile)",
+        "Magnetite"
+      ],
+      "chemical_formula": "(Mg,Fe)3Si2O5(OH)4",
+      "crystal_system": "Monoclinic (Aggregate)",
+      "bc_zones": [
+        "intermontane",
+        "omineca",
+        "coast"
+      ],
+      "description": "A green, mottled, waxy-feeling metamorphic rock formed when mantle peridotite reacts with water. Very common along BC fault zones and nephrite jade belts (e.g., Bridge River, Cassiar).",
+      "special_features": "Distinctive greasy/waxy feel, scaly green 'snakeskin' look, easily scratched by a steel knife, often weakly magnetic.",
+      "similar_rocks": [
+        {
+          "name": "Jade (Nephrite)",
+          "diff": "Nephrite jade is much harder (Mohs 6-6.5, resists a steel knife) and far tougher; serpentinite scratches easily with steel."
+        }
+      ],
+      "economic_uses": "Ornamental carving stone and indicator host rock for nephrite jade deposits."
+    },
+    {
+      "id": "hornfels",
+      "name": "Hornfels",
+      "scientific_name": "Contact Metamorphic Rock",
+      "category": "Metamorphic",
+      "mohs_min": 5.5,
+      "mohs_max": 6.5,
+      "hardness_label": "5.5 - 6.5",
+      "luster": [
+        "dull",
+        "waxy"
+      ],
+      "grain_size": [
+        "aphanitic",
+        "massive"
+      ],
+      "colors": [
+        "black",
+        "dark_grey",
+        "brown"
+      ],
+      "rgb_prototypes": [
+        [
+          54,
+          52,
+          54
+        ],
+        [
+          74,
+          68,
+          64
+        ],
+        [
+          44,
+          46,
+          50
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "low",
+        "color_variance": "low",
+        "banding": false,
+        "specular": false
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "average",
+      "cleavage_fracture": "Sharp splintery to sub-conchoidal fracture",
+      "composition": [
+        "Fine Quartz",
+        "Feldspar",
+        "Biotite",
+        "Andalusite/Cordierite"
+      ],
+      "chemical_formula": "Baked aluminosilicate aggregate",
+      "crystal_system": "Non-foliated Aggregate",
+      "bc_zones": [
+        "coast",
+        "omineca",
+        "intermontane"
+      ],
+      "description": "A very hard, dense, non-foliated rock 'baked' by heat next to an igneous intrusion. Breaks with sharp edges and rings when struck.",
+      "special_features": "Fine-grained, flinty toughness, lacks foliation, often shows faint color banding from original sediment.",
+      "similar_rocks": [
+        {
+          "name": "Basalt",
+          "diff": "Basalt is often slightly vesicular or magnetic and shows tiny igneous laths under a lens; hornfels has a baked flinty texture."
+        }
+      ],
+      "economic_uses": "High-strength crushed roadstone and ballast."
+    },
+    {
+      "id": "amphibolite",
+      "name": "Amphibolite",
+      "scientific_name": "Mafic Metamorphic Rock",
+      "category": "Metamorphic",
+      "mohs_min": 5.0,
+      "mohs_max": 6.0,
+      "hardness_label": "5.0 - 6.0",
+      "luster": [
+        "vitreous",
+        "submetallic"
+      ],
+      "grain_size": [
+        "phaneritic",
+        "foliated"
+      ],
+      "colors": [
+        "black",
+        "dark_green",
+        "dark_grey"
+      ],
+      "rgb_prototypes": [
+        [
+          42,
+          48,
+          46
+        ],
+        [
+          56,
+          62,
+          60
+        ],
+        [
+          34,
+          38,
+          40
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "high",
+        "color_variance": "medium",
+        "banding": true,
+        "specular": true
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "heavy",
+      "cleavage_fracture": "Splintery along aligned hornblende needles",
+      "composition": [
+        "Hornblende Amphibole (>50%)",
+        "Plagioclase Feldspar",
+        "Minor Garnet/Epidote"
+      ],
+      "chemical_formula": "Ca2(Mg,Fe,Al)5(Al,Si)8O22(OH)2 + Plagioclase",
+      "crystal_system": "Monoclinic (Hornblende dominant)",
+      "bc_zones": [
+        "omineca",
+        "coast",
+        "glacial_drift"
+      ],
+      "description": "A dark, heavy metamorphic rock dominated by shiny black needle-like hornblende crystals and minor white plagioclase.",
+      "special_features": "Glittering aligned black prismatic needles; dense feel.",
+      "similar_rocks": [
+        {
+          "name": "Gabbro",
+          "diff": "Gabbro has stubby randomly oriented dark crystals rather than aligned shiny needles."
+        }
+      ],
+      "economic_uses": "Crushed aggregate, railroad ballast, and dimension stone."
+    },
+    {
+      "id": "quartz_clear",
+      "name": "Quartz (Clear / Milky)",
+      "scientific_name": "Silicon Dioxide (Quartz)",
+      "category": "Mineral",
+      "mohs_min": 7.0,
+      "mohs_max": 7.0,
+      "hardness_label": "7.0",
+      "luster": [
+        "vitreous"
+      ],
+      "grain_size": [
+        "crystalline",
+        "massive"
+      ],
+      "colors": [
+        "white",
+        "clear",
+        "grey"
+      ],
+      "rgb_prototypes": [
+        [
+          235,
+          235,
+          232
+        ],
+        [
+          214,
+          216,
+          218
+        ],
+        [
+          244,
+          242,
+          236
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "low",
+        "color_variance": "low",
+        "banding": false,
+        "specular": true
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "average",
+      "cleavage_fracture": "No cleavage; curved conchoidal fracture",
+      "composition": [
+        "Silicon Dioxide (SiO2)"
+      ],
+      "chemical_formula": "SiO2",
+      "crystal_system": "Trigonal (Hexagonal prisms)",
+      "bc_zones": [
+        "intermontane",
+        "omineca",
+        "coast",
+        "foreland",
+        "insular",
+        "glacial_drift"
+      ],
+      "description": "One of Earth's most abundant minerals. Forms glassy clear or opaque milky-white veins and six-sided pointed crystals. Easily scratches glass and steel.",
+      "special_features": "Mohs 7 hardness, glassy luster, conchoidal fracture with zero flat cleavage planes.",
+      "similar_rocks": [
+        {
+          "name": "Calcite",
+          "diff": "Calcite is Mohs 3 (scratched by copper/steel), breaks into flat rhombohedra, and fizzes in vinegar."
+        },
+        {
+          "name": "Feldspar",
+          "diff": "Feldspar has two flat 90-degree cleavage faces that flash like mirrors and is slightly softer (Mohs 6)."
+        }
+      ],
+      "economic_uses": "Glassmaking, electronics (piezoelectric oscillators), silicon metal, and lapidary."
+    },
+    {
+      "id": "amethyst",
+      "name": "Amethyst",
+      "scientific_name": "Purple Variety of Quartz",
+      "category": "Mineral",
+      "mohs_min": 7.0,
+      "mohs_max": 7.0,
+      "hardness_label": "7.0",
+      "luster": [
+        "vitreous"
+      ],
+      "grain_size": [
+        "crystalline"
+      ],
+      "colors": [
+        "purple",
+        "violet"
+      ],
+      "rgb_prototypes": [
+        [
+          132,
+          92,
+          158
+        ],
+        [
+          162,
+          128,
+          184
+        ],
+        [
+          96,
+          62,
+          126
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "medium",
+        "color_variance": "medium",
+        "banding": false,
+        "specular": true
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "average",
+      "cleavage_fracture": "Conchoidal fracture",
+      "composition": [
+        "Silicon Dioxide with trace Fe3+"
+      ],
+      "chemical_formula": "SiO2 (Fe3+)",
+      "crystal_system": "Trigonal",
+      "bc_zones": [
+        "intermontane",
+        "omineca"
+      ],
+      "description": "The violet-to-deep-purple gemstone variety of quartz, colored by trace iron and natural irradiation.",
+      "special_features": "Purple six-sided pyramidal crystals or drusy clusters; scratches glass.",
+      "similar_rocks": [
+        {
+          "name": "Fluorite",
+          "diff": "Purple fluorite is much softer (Mohs 4, easily scratched by a steel knife) and has perfect octahedral cleavage."
+        }
+      ],
+      "economic_uses": "Gemstones, jewelry, and mineral specimens."
+    },
+    {
+      "id": "rose_quartz",
+      "name": "Rose Quartz",
+      "scientific_name": "Pink Variety of Quartz",
+      "category": "Mineral",
+      "mohs_min": 7.0,
+      "mohs_max": 7.0,
+      "hardness_label": "7.0",
+      "luster": [
+        "vitreous",
+        "waxy"
+      ],
+      "grain_size": [
+        "massive",
+        "crystalline"
+      ],
+      "colors": [
+        "pink"
+      ],
+      "rgb_prototypes": [
+        [
+          224,
+          178,
+          186
+        ],
+        [
+          236,
+          198,
+          204
+        ],
+        [
+          208,
+          158,
+          168
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "low",
+        "color_variance": "low",
+        "banding": false,
+        "specular": true
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "average",
+      "cleavage_fracture": "Conchoidal fracture",
+      "composition": [
+        "Silicon Dioxide with microscopic dumortierite/Ti"
+      ],
+      "chemical_formula": "SiO2",
+      "crystal_system": "Trigonal",
+      "bc_zones": [
+        "omineca",
+        "coast"
+      ],
+      "description": "Translucent pale-to-medium pink massive quartz typically found in pegmatite cores.",
+      "special_features": "Cloudy translucent pink color, glassy sheen, Mohs 7 hardness.",
+      "similar_rocks": [
+        {
+          "name": "Pink Feldspar (Orthoclase)",
+          "diff": "Feldspar is opaque and breaks along flat 90-degree cleavage planes; rose quartz is translucent with curved fracture."
+        }
+      ],
+      "economic_uses": "Ornamental carvings, tumbled stones, and jewelry."
+    },
+    {
+      "id": "calcite",
+      "name": "Calcite",
+      "scientific_name": "Calcium Carbonate",
+      "category": "Mineral",
+      "mohs_min": 3.0,
+      "mohs_max": 3.0,
+      "hardness_label": "3.0",
+      "luster": [
+        "vitreous",
+        "pearly"
+      ],
+      "grain_size": [
+        "crystalline",
+        "massive"
+      ],
+      "colors": [
+        "white",
+        "clear",
+        "yellow",
+        "tan",
+        "pink"
+      ],
+      "rgb_prototypes": [
+        [
+          232,
+          228,
+          218
+        ],
+        [
+          224,
+          210,
+          175
+        ],
+        [
+          242,
+          240,
+          236
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "low",
+        "color_variance": "low",
+        "banding": false,
+        "specular": true
+      },
+      "streak": "white",
+      "acid_reaction": "strong",
+      "magnetic": "none",
+      "heft": "average",
+      "cleavage_fracture": "Perfect rhombohedral cleavage in 3 directions (tilted boxes)",
+      "composition": [
+        "Calcium Carbonate (CaCO3)"
+      ],
+      "chemical_formula": "CaCO3",
+      "crystal_system": "Trigonal",
+      "bc_zones": [
+        "foreland",
+        "intermontane",
+        "insular",
+        "omineca"
+      ],
+      "description": "A common vein and cavity mineral famous for breaking into slanted box-like rhombohedra and fizzing violently in weak acid.",
+      "special_features": "Scratched by a copper coin or steel blade, double refraction in clear pieces, instant fizz in vinegar.",
+      "similar_rocks": [
+        {
+          "name": "Quartz (Clear / Milky)",
+          "diff": "Quartz scratches glass and never fizzes; calcite is scratched by steel and fizzes immediately."
+        },
+        {
+          "name": "Gypsum",
+          "diff": "Gypsum is soft enough to scratch with your fingernail (Mohs 2) and does not fizz."
+        }
+      ],
+      "economic_uses": "Cement, optical prisms, soil neutralization, and chemical feedstock."
+    },
+    {
+      "id": "feldspar",
+      "name": "Feldspar (Orthoclase / Plagioclase)",
+      "scientific_name": "Alkali / Plagioclase Aluminosilicate",
+      "category": "Mineral",
+      "mohs_min": 6.0,
+      "mohs_max": 6.5,
+      "hardness_label": "6.0 - 6.5",
+      "luster": [
+        "vitreous",
+        "pearly"
+      ],
+      "grain_size": [
+        "crystalline",
+        "massive"
+      ],
+      "colors": [
+        "pink",
+        "white",
+        "tan",
+        "grey"
+      ],
+      "rgb_prototypes": [
+        [
+          218,
+          172,
+          158
+        ],
+        [
+          228,
+          224,
+          218
+        ],
+        [
+          198,
+          186,
+          174
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "medium",
+        "color_variance": "low",
+        "banding": false,
+        "specular": true
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "average",
+      "cleavage_fracture": "Two good cleavage planes intersecting at ~90 degrees",
+      "composition": [
+        "Potassium, Sodium, or Calcium Aluminosilicate"
+      ],
+      "chemical_formula": "(K,Na)AlSi3O8 - CaAl2Si2O8",
+      "crystal_system": "Monoclinic / Triclinic",
+      "bc_zones": [
+        "coast",
+        "omineca",
+        "intermontane",
+        "glacial_drift"
+      ],
+      "description": "Earth's most abundant rock-forming mineral group. Forms blocky pink, salmon, or white crystals with flat mirror-like cleavage faces.",
+      "special_features": "Two flat cleavage planes at right angles; plagioclase often shows fine parallel grooves (striations) on cleavage faces.",
+      "similar_rocks": [
+        {
+          "name": "Quartz (Clear / Milky)",
+          "diff": "Quartz has no flat cleavage planes (curved glassy fracture) and is harder (Mohs 7)."
+        }
+      ],
+      "economic_uses": "Ceramics, porcelain, glassmaking, and scouring abrasives."
+    },
+    {
+      "id": "pyrite",
+      "name": "Pyrite (Fool's Gold)",
+      "scientific_name": "Iron Disulfide",
+      "category": "Mineral",
+      "mohs_min": 6.0,
+      "mohs_max": 6.5,
+      "hardness_label": "6.0 - 6.5",
+      "luster": [
+        "metallic"
+      ],
+      "grain_size": [
+        "crystalline",
+        "massive"
+      ],
+      "colors": [
+        "gold",
+        "brass",
+        "yellow"
+      ],
+      "rgb_prototypes": [
+        [
+          186,
+          166,
+          114
+        ],
+        [
+          162,
+          146,
+          102
+        ],
+        [
+          202,
+          184,
+          132
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "medium",
+        "color_variance": "medium",
+        "banding": false,
+        "specular": true
+      },
+      "streak": "green_black",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "very_heavy",
+      "cleavage_fracture": "Brittle uneven to conchoidal fracture",
+      "composition": [
+        "Iron Disulfide (FeS2)"
+      ],
+      "chemical_formula": "FeS2",
+      "crystal_system": "Isometric (Cubic / Pyritohedral)",
+      "bc_zones": [
+        "intermontane",
+        "omineca",
+        "coast",
+        "insular"
+      ],
+      "description": "A bright brass-yellow metallic sulfide mineral that forms sharp cubes or dense granular masses. Abundant in BC porphyry and hydrothermal mineral deposits.",
+      "special_features": "Brittle, scratches glass (Mohs 6-6.5), leaves a greenish-black streak, feels very heavy.",
+      "similar_rocks": [
+        {
+          "name": "Chalcopyrite",
+          "diff": "Chalcopyrite is deeper yellow, often tarnished iridescent purple/blue, and is easily scratched by a steel knife (Mohs 3.5-4)."
+        },
+        {
+          "name": "Native Gold",
+          "diff": "Real gold is buttery yellow, soft/malleable (dents with a pin), and leaves a gold streak."
+        }
+      ],
+      "economic_uses": "Sulfuric acid production and important pathfinder mineral for gold and copper exploration."
+    },
+    {
+      "id": "chalcopyrite",
+      "name": "Chalcopyrite",
+      "scientific_name": "Copper Iron Sulfide",
+      "category": "Mineral",
+      "mohs_min": 3.5,
+      "mohs_max": 4.0,
+      "hardness_label": "3.5 - 4.0",
+      "luster": [
+        "metallic"
+      ],
+      "grain_size": [
+        "massive",
+        "crystalline"
+      ],
+      "colors": [
+        "gold",
+        "yellow",
+        "brass",
+        "multi"
+      ],
+      "rgb_prototypes": [
+        [
+          184,
+          152,
+          68
+        ],
+        [
+          158,
+          128,
+          56
+        ],
+        [
+          142,
+          116,
+          86
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "medium",
+        "color_variance": "high",
+        "banding": false,
+        "specular": true
+      },
+      "streak": "green_black",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "heavy",
+      "cleavage_fracture": "Brittle uneven fracture",
+      "composition": [
+        "Copper Iron Sulfide (CuFeS2)"
+      ],
+      "chemical_formula": "CuFeS2",
+      "crystal_system": "Tetragonal",
+      "bc_zones": [
+        "intermontane",
+        "omineca",
+        "coast",
+        "insular"
+      ],
+      "description": "The primary copper ore mineral in British Columbia's major porphyry copper mines (e.g., Highland Valley, Mount Milligan, Gibraltar). Deeper brass-gold than pyrite and often tarnishes iridescent.",
+      "special_features": "Scratched easily by a steel pocketknife (unlike pyrite); greenish-black streak; often shows peacock-blue/purple tarnish.",
+      "similar_rocks": [
+        {
+          "name": "Pyrite (Fool's Gold)",
+          "diff": "Pyrite is paler brass-yellow and too hard to scratch with a steel blade (Mohs 6-6.5)."
+        }
+      ],
+      "economic_uses": "World's most important ore of copper."
+    },
+    {
+      "id": "magnetite",
+      "name": "Magnetite",
+      "scientific_name": "Iron(II,III) Oxide",
+      "category": "Mineral",
+      "mohs_min": 5.5,
+      "mohs_max": 6.5,
+      "hardness_label": "5.5 - 6.5",
+      "luster": [
+        "metallic",
+        "submetallic"
+      ],
+      "grain_size": [
+        "massive",
+        "crystalline"
+      ],
+      "colors": [
+        "black",
+        "dark_grey"
+      ],
+      "rgb_prototypes": [
+        [
+          38,
+          40,
+          44
+        ],
+        [
+          56,
+          58,
+          62
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "medium",
+        "color_variance": "low",
+        "banding": false,
+        "specular": true
+      },
+      "streak": "black",
+      "acid_reaction": "none",
+      "magnetic": "strong",
+      "heft": "very_heavy",
+      "cleavage_fracture": "Uneven to sub-conchoidal fracture",
+      "composition": [
+        "Iron Oxide (Fe3O4)"
+      ],
+      "chemical_formula": "Fe3O4",
+      "crystal_system": "Isometric (Octahedral)",
+      "bc_zones": [
+        "insular",
+        "intermontane",
+        "coast",
+        "omineca"
+      ],
+      "description": "A dense, black metallic iron oxide mineral that is strongly attracted to a magnet. The lodestone variety is naturally magnetized.",
+      "special_features": "Strongly magnetic\u2014instant diagnostic test; very heavy; black streak.",
+      "similar_rocks": [
+        {
+          "name": "Hematite",
+          "diff": "Hematite is non-magnetic and leaves a unmistakable rusty-red/cherry-red streak."
+        }
+      ],
+      "economic_uses": "Major iron ore and dense-media coal washing."
+    },
+    {
+      "id": "hematite",
+      "name": "Hematite",
+      "scientific_name": "Iron(III) Oxide",
+      "category": "Mineral",
+      "mohs_min": 5.5,
+      "mohs_max": 6.5,
+      "hardness_label": "5.5 - 6.5",
+      "luster": [
+        "metallic",
+        "earthy",
+        "submetallic"
+      ],
+      "grain_size": [
+        "massive",
+        "crystalline",
+        "aphanitic"
+      ],
+      "colors": [
+        "silver",
+        "black",
+        "red",
+        "brown"
+      ],
+      "rgb_prototypes": [
+        [
+          92,
+          86,
+          88
+        ],
+        [
+          134,
+          68,
+          58
+        ],
+        [
+          64,
+          62,
+          66
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "low",
+        "color_variance": "low",
+        "banding": false,
+        "specular": true
+      },
+      "streak": "red_brown",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "very_heavy",
+      "cleavage_fracture": "Uneven to sub-conchoidal",
+      "composition": [
+        "Iron(III) Oxide (Fe2O3)"
+      ],
+      "chemical_formula": "Fe2O3",
+      "crystal_system": "Trigonal",
+      "bc_zones": [
+        "foreland",
+        "omineca",
+        "intermontane"
+      ],
+      "description": "A heavy iron oxide mineral ranging from shiny silver-grey metallic ('specularite') to earthy brick-red masses. Always leaves a diagnostic rusty-red streak.",
+      "special_features": "Cherry-red to reddish-brown streak regardless of whether the specimen looks silver, black, or red; non-magnetic; very heavy.",
+      "similar_rocks": [
+        {
+          "name": "Magnetite",
+          "diff": "Magnetite is strongly magnetic and leaves a black streak."
+        },
+        {
+          "name": "Galena",
+          "diff": "Galena is much softer (Mohs 2.5), has cubic cleavage, and leaves a lead-grey streak."
+        }
+      ],
+      "economic_uses": "Primary iron ore, red pigment (ochre), radiation shielding, and jewelry."
+    },
+    {
+      "id": "galena",
+      "name": "Galena",
+      "scientific_name": "Lead(II) Sulfide",
+      "category": "Mineral",
+      "mohs_min": 2.5,
+      "mohs_max": 2.5,
+      "hardness_label": "2.5",
+      "luster": [
+        "metallic"
+      ],
+      "grain_size": [
+        "crystalline",
+        "massive"
+      ],
+      "colors": [
+        "silver",
+        "grey"
+      ],
+      "rgb_prototypes": [
+        [
+          136,
+          140,
+          148
+        ],
+        [
+          108,
+          112,
+          120
+        ],
+        [
+          164,
+          168,
+          174
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "medium",
+        "color_variance": "low",
+        "banding": false,
+        "specular": true
+      },
+      "streak": "grey",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "very_heavy",
+      "cleavage_fracture": "Perfect cubic cleavage in 3 directions at 90 degrees",
+      "composition": [
+        "Lead Sulfide (PbS)",
+        "Often traces of Silver"
+      ],
+      "chemical_formula": "PbS",
+      "crystal_system": "Isometric",
+      "bc_zones": [
+        "omineca",
+        "foreland",
+        "intermontane"
+      ],
+      "description": "A remarkably heavy, bright silver-grey metallic mineral that breaks into stepped right-angle cubes. Famous across BC's Kootenay and Slocan silver-lead mining districts.",
+      "special_features": "Astonishingly heavy (SG ~7.5), bright silver cubic cleavage faces, soft (scratched by copper coin), lead-grey streak. Wash hands after handling.",
+      "similar_rocks": [
+        {
+          "name": "Hematite",
+          "diff": "Hematite is harder (Mohs 6), lacks cubic cleavage, and leaves a red-brown streak."
+        }
+      ],
+      "economic_uses": "Primary ore of lead and a major source of silver."
+    },
+    {
+      "id": "mica_muscovite",
+      "name": "Muscovite / Biotite Mica",
+      "scientific_name": "Phyllosilicate Sheet Mica",
+      "category": "Mineral",
+      "mohs_min": 2.0,
+      "mohs_max": 3.0,
+      "hardness_label": "2.0 - 3.0",
+      "luster": [
+        "pearly",
+        "vitreous",
+        "submetallic"
+      ],
+      "grain_size": [
+        "foliated",
+        "crystalline"
+      ],
+      "colors": [
+        "silver",
+        "black",
+        "brown",
+        "clear"
+      ],
+      "rgb_prototypes": [
+        [
+          182,
+          178,
+          168
+        ],
+        [
+          52,
+          48,
+          44
+        ],
+        [
+          148,
+          138,
+          124
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "high",
+        "color_variance": "medium",
+        "banding": true,
+        "specular": true
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "average",
+      "cleavage_fracture": "Perfect basal cleavage\u2014peels into paper-thin elastic flexible sheets",
+      "composition": [
+        "Potassium Aluminum/Iron/Magnesium Silicate"
+      ],
+      "chemical_formula": "KAl2(AlSi3O10)(OH)2 / K(Mg,Fe)3AlSi3O10(OH)2",
+      "crystal_system": "Monoclinic",
+      "bc_zones": [
+        "omineca",
+        "coast",
+        "intermontane"
+      ],
+      "description": "Sheet silicate minerals (silver-clear muscovite or shiny black biotite) that peel easily into translucent, springy, paper-thin flakes.",
+      "special_features": "Peels into ultra-thin elastic sheets that spring back when bent; easily scratched by a fingernail.",
+      "similar_rocks": [
+        {
+          "name": "Talc",
+          "diff": "Talc feels greasy/soapy and its flakes are NOT elastic (they stay bent or crumble)."
+        }
+      ],
+      "economic_uses": "Electrical insulators, cosmetics shimmer, paint filler, and drywall joint compound."
+    },
+    {
+      "id": "garnet",
+      "name": "Garnet (Almandine)",
+      "scientific_name": "Iron Aluminum Nesosilicate",
+      "category": "Mineral",
+      "mohs_min": 6.5,
+      "mohs_max": 7.5,
+      "hardness_label": "6.5 - 7.5",
+      "luster": [
+        "vitreous",
+        "resinous"
+      ],
+      "grain_size": [
+        "crystalline"
+      ],
+      "colors": [
+        "red",
+        "brown",
+        "purple"
+      ],
+      "rgb_prototypes": [
+        [
+          118,
+          44,
+          48
+        ],
+        [
+          94,
+          38,
+          42
+        ],
+        [
+          142,
+          58,
+          56
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "medium",
+        "color_variance": "medium",
+        "banding": false,
+        "specular": true
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "heavy",
+      "cleavage_fracture": "No cleavage; conchoidal fracture",
+      "composition": [
+        "Iron Aluminum Silicate (Fe3Al2(SiO4)3)"
+      ],
+      "chemical_formula": "Fe3Al2(SiO4)3",
+      "crystal_system": "Isometric (Dodecahedral)",
+      "bc_zones": [
+        "omineca",
+        "coast"
+      ],
+      "description": "Deep wine-red to brownish-red 12-sided (dodecahedral) crystals commonly embedded in mica schist and gneiss throughout BC's Omineca Belt.",
+      "special_features": "Soccer-ball-like faceted crystal shape, very hard (scratches glass easily), deep red color.",
+      "similar_rocks": [
+        {
+          "name": "Jasper",
+          "diff": "Jasper is opaque and massive with no faceted crystal faces."
+        }
+      ],
+      "economic_uses": "Waterjet cutting abrasive, sandpaper, filtration media, and gemstones."
+    },
+    {
+      "id": "jade_nephrite",
+      "name": "Nephrite Jade",
+      "scientific_name": "Tremolite-Actinolite Amphibole Jade",
+      "category": "Mineral",
+      "mohs_min": 6.0,
+      "mohs_max": 6.5,
+      "hardness_label": "6.0 - 6.5",
+      "luster": [
+        "waxy",
+        "resinous",
+        "vitreous"
+      ],
+      "grain_size": [
+        "aphanitic",
+        "massive"
+      ],
+      "colors": [
+        "green",
+        "dark_green",
+        "olive"
+      ],
+      "rgb_prototypes": [
+        [
+          64,
+          108,
+          74
+        ],
+        [
+          46,
+          86,
+          58
+        ],
+        [
+          92,
+          134,
+          96
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "low",
+        "color_variance": "low",
+        "banding": false,
+        "specular": true
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "heavy",
+      "cleavage_fracture": "Extremely tough, splintery fracture; resists shattering",
+      "composition": [
+        "Interlocking Fibrous Actinolite-Tremolite"
+      ],
+      "chemical_formula": "Ca2(Mg,Fe)5Si8O22(OH)2",
+      "crystal_system": "Monoclinic (Felted Fibrous)",
+      "bc_zones": [
+        "intermontane",
+        "omineca",
+        "coast"
+      ],
+      "description": "British Columbia's official provincial gemstone. An extraordinarily tough, dense, waxy-green rock found along the Fraser River, Lillooet, and Cassiar jade belts.",
+      "special_features": "Resists scratching by a steel pocketknife (key test vs. serpentinite!); glows translucent green when a strong flashlight is pressed against a thin edge; feels heavy.",
+      "similar_rocks": [
+        {
+          "name": "Serpentinite",
+          "diff": "Serpentinite is easily scratched by a steel blade (Mohs 3-4); nephrite resists steel and is dramatically tougher."
+        },
+        {
+          "name": "Epidote",
+          "diff": "Epidote is brighter pistachio-green and brittle rather than tough."
+        }
+      ],
+      "economic_uses": "Fine carving, jewelry, and collectible BC gemstones."
+    },
+    {
+      "id": "jasper",
+      "name": "Jasper",
+      "scientific_name": "Opaque Microcrystalline Quartz",
+      "category": "Mineral",
+      "mohs_min": 6.5,
+      "mohs_max": 7.0,
+      "hardness_label": "6.5 - 7.0",
+      "luster": [
+        "waxy",
+        "dull",
+        "vitreous"
+      ],
+      "grain_size": [
+        "aphanitic",
+        "massive"
+      ],
+      "colors": [
+        "red",
+        "yellow",
+        "brown",
+        "orange"
+      ],
+      "rgb_prototypes": [
+        [
+          162,
+          68,
+          52
+        ],
+        [
+          186,
+          134,
+          62
+        ],
+        [
+          134,
+          72,
+          56
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "low",
+        "color_variance": "medium",
+        "banding": false,
+        "specular": true
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "average",
+      "cleavage_fracture": "Smooth conchoidal fracture",
+      "composition": [
+        "Microcrystalline Quartz + Iron Oxide Pigment"
+      ],
+      "chemical_formula": "SiO2 + Fe2O3",
+      "crystal_system": "Trigonal (Cryptocrystalline)",
+      "bc_zones": [
+        "intermontane",
+        "insular",
+        "glacial_drift"
+      ],
+      "description": "An opaque, richly colored (brick red, mustard yellow, terracotta) variety of chalcedony/chert colored by iron oxides. Takes a brilliant glassy polish.",
+      "special_features": "Opaque (unlike translucent agate), scratches glass easily, smooth curved fracture.",
+      "similar_rocks": [
+        {
+          "name": "Agate",
+          "diff": "Agate is translucent with delicate concentric bands; jasper is opaque."
+        }
+      ],
+      "economic_uses": "Lapidary, cabochons, tumbled stones, and decorative inlays."
+    },
+    {
+      "id": "agate",
+      "name": "Agate",
+      "scientific_name": "Banded Translucent Chalcedony",
+      "category": "Mineral",
+      "mohs_min": 6.5,
+      "mohs_max": 7.0,
+      "hardness_label": "6.5 - 7.0",
+      "luster": [
+        "waxy",
+        "vitreous"
+      ],
+      "grain_size": [
+        "aphanitic",
+        "massive"
+      ],
+      "colors": [
+        "white",
+        "grey",
+        "orange",
+        "blue",
+        "multi"
+      ],
+      "rgb_prototypes": [
+        [
+          186,
+          178,
+          172
+        ],
+        [
+          198,
+          148,
+          114
+        ],
+        [
+          154,
+          166,
+          178
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "medium",
+        "color_variance": "high",
+        "banding": true,
+        "specular": true
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "average",
+      "cleavage_fracture": "Smooth conchoidal fracture",
+      "composition": [
+        "Banded Microcrystalline Silica (Chalcedony)"
+      ],
+      "chemical_formula": "SiO2",
+      "crystal_system": "Trigonal (Cryptocrystalline)",
+      "bc_zones": [
+        "intermontane",
+        "insular",
+        "glacial_drift"
+      ],
+      "description": "Translucent, concentrically banded chalcedony quartz that forms inside volcanic basalt cavities (amygdules). Popular among BC rockhounds around Kamloops, Francois Lake, and Haida Gwaii.",
+      "special_features": "Light passes through thin edges; delicate curved banding; Mohs 7 hardness.",
+      "similar_rocks": [
+        {
+          "name": "Jasper",
+          "diff": "Jasper is opaque; agate is translucent with fine parallel or concentric bands."
+        }
+      ],
+      "economic_uses": "Gemstones, lapidary, and mortar-and-pestle labware."
+    },
+    {
+      "id": "malachite",
+      "name": "Malachite",
+      "scientific_name": "Copper Carbonate Hydroxide",
+      "category": "Mineral",
+      "mohs_min": 3.5,
+      "mohs_max": 4.0,
+      "hardness_label": "3.5 - 4.0",
+      "luster": [
+        "silky",
+        "vitreous",
+        "earthy"
+      ],
+      "grain_size": [
+        "massive",
+        "crystalline"
+      ],
+      "colors": [
+        "green"
+      ],
+      "rgb_prototypes": [
+        [
+          38,
+          136,
+          78
+        ],
+        [
+          26,
+          102,
+          58
+        ],
+        [
+          66,
+          162,
+          102
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "medium",
+        "color_variance": "medium",
+        "banding": true,
+        "specular": true
+      },
+      "streak": "green_black",
+      "acid_reaction": "strong",
+      "magnetic": "none",
+      "heft": "heavy",
+      "cleavage_fracture": "Sub-conchoidal to splintery",
+      "composition": [
+        "Copper Carbonate Hydroxide"
+      ],
+      "chemical_formula": "Cu2CO3(OH)2",
+      "crystal_system": "Monoclinic",
+      "bc_zones": [
+        "intermontane",
+        "omineca",
+        "insular"
+      ],
+      "description": "A vivid emerald-to-kelly green secondary copper mineral forming bright crusts or banded botryoidal masses on weathered copper outcrops.",
+      "special_features": "Unmistakable bright green color, pale green streak, fizzes in vinegar/acid, heavy.",
+      "similar_rocks": [
+        {
+          "name": "Serpentinite",
+          "diff": "Serpentinite does NOT fizz in acid and has a white streak; malachite fizzes and leaves a green streak."
+        },
+        {
+          "name": "Epidote",
+          "diff": "Epidote is pistachio-green, much harder (Mohs 6-7), and never fizzes."
+        }
+      ],
+      "economic_uses": "Secondary copper ore, copper prospecting indicator, and ornamental stone."
+    },
+    {
+      "id": "epidote",
+      "name": "Epidote",
+      "scientific_name": "Calcium Aluminum Iron Sorosilicate",
+      "category": "Mineral",
+      "mohs_min": 6.0,
+      "mohs_max": 7.0,
+      "hardness_label": "6.0 - 7.0",
+      "luster": [
+        "vitreous"
+      ],
+      "grain_size": [
+        "crystalline",
+        "massive"
+      ],
+      "colors": [
+        "green",
+        "olive",
+        "yellow"
+      ],
+      "rgb_prototypes": [
+        [
+          118,
+          138,
+          62
+        ],
+        [
+          96,
+          118,
+          52
+        ],
+        [
+          142,
+          156,
+          74
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "medium",
+        "color_variance": "medium",
+        "banding": false,
+        "specular": true
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "average",
+      "cleavage_fracture": "One perfect cleavage; uneven fracture",
+      "composition": [
+        "Calcium Aluminum Iron Silicate"
+      ],
+      "chemical_formula": "Ca2(Fe3+,Al)Al2(SiO4)(Si2O7)O(OH)",
+      "crystal_system": "Monoclinic",
+      "bc_zones": [
+        "intermontane",
+        "coast",
+        "insular",
+        "omineca"
+      ],
+      "description": "A distinctive pistachio-green metamorphic and hydrothermal alteration mineral common in veins cutting BC volcanic rocks and skarns.",
+      "special_features": "Signature yellow-green 'pistachio' shade, hard (scratches glass), glassy luster.",
+      "similar_rocks": [
+        {
+          "name": "Peridotite",
+          "diff": "Peridotite is granular olive-green olivine rock; epidote is brighter pistachio-green and often occurs in veins/crusts."
+        },
+        {
+          "name": "Serpentinite",
+          "diff": "Serpentinite is soft (scratched by steel) and waxy."
+        }
+      ],
+      "economic_uses": "Collector specimens, lapidary (unakite), and skarn/porphyry alteration indicator."
+    },
+    {
+      "id": "gypsum",
+      "name": "Gypsum / Selenite",
+      "scientific_name": "Hydrous Calcium Sulfate",
+      "category": "Mineral",
+      "mohs_min": 2.0,
+      "mohs_max": 2.0,
+      "hardness_label": "2.0",
+      "luster": [
+        "pearly",
+        "silky",
+        "vitreous"
+      ],
+      "grain_size": [
+        "crystalline",
+        "massive"
+      ],
+      "colors": [
+        "white",
+        "clear",
+        "tan"
+      ],
+      "rgb_prototypes": [
+        [
+          236,
+          234,
+          228
+        ],
+        [
+          220,
+          214,
+          204
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "low",
+        "color_variance": "low",
+        "banding": false,
+        "specular": true
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "light",
+      "cleavage_fracture": "One perfect cleavage; breaks into thin non-elastic plates",
+      "composition": [
+        "Calcium Sulfate Dihydrate"
+      ],
+      "chemical_formula": "CaSO4\u00b72H2O",
+      "crystal_system": "Monoclinic",
+      "bc_zones": [
+        "foreland",
+        "intermontane"
+      ],
+      "description": "A very soft evaporite mineral (defining Mohs 2) found as clear selenite blades, satin spar, or massive white alabaster.",
+      "special_features": "Easily scratched by a human fingernail; does NOT fizz in vinegar; feels slightly warm to the touch.",
+      "similar_rocks": [
+        {
+          "name": "Calcite",
+          "diff": "Calcite cannot be scratched by a fingernail (Mohs 3) and fizzes vigorously in vinegar."
+        },
+        {
+          "name": "Quartz (Clear / Milky)",
+          "diff": "Quartz is Mohs 7 and scratches glass."
+        }
+      ],
+      "economic_uses": "Drywall/plasterboard, plaster of Paris, soil conditioner, and cement retarder."
+    },
+    {
+      "id": "talc",
+      "name": "Talc / Soapstone",
+      "scientific_name": "Hydrous Magnesium Silicate",
+      "category": "Mineral",
+      "mohs_min": 1.0,
+      "mohs_max": 1.5,
+      "hardness_label": "1.0 - 1.5",
+      "luster": [
+        "pearly",
+        "waxy"
+      ],
+      "grain_size": [
+        "foliated",
+        "massive"
+      ],
+      "colors": [
+        "white",
+        "light_grey",
+        "green"
+      ],
+      "rgb_prototypes": [
+        [
+          218,
+          222,
+          216
+        ],
+        [
+          186,
+          196,
+          184
+        ],
+        [
+          230,
+          232,
+          228
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "low",
+        "color_variance": "low",
+        "banding": false,
+        "specular": false
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "average",
+      "cleavage_fracture": "Perfect micaceous cleavage; soft flaky crumble",
+      "composition": [
+        "Magnesium Silicate Hydroxide"
+      ],
+      "chemical_formula": "Mg3Si4O10(OH)2",
+      "crystal_system": "Monoclinic / Triclinic",
+      "bc_zones": [
+        "omineca",
+        "intermontane",
+        "coast"
+      ],
+      "description": "The softest mineral on the Mohs scale (1). Has an unmistakable greasy, soapy feel and flakes effortlessly under a fingernail.",
+      "special_features": "Soapy/greasy feel, scratches effortlessly with a fingernail, leaves a white powder.",
+      "similar_rocks": [
+        {
+          "name": "Serpentinite",
+          "diff": "Serpentinite is waxy but harder (Mohs 3-4, cannot be scratched by a fingernail)."
+        }
+      ],
+      "economic_uses": "Carving stone (soapstone), ceramics, paper coating, plastics filler, and industrial lubricants."
+    },
+    {
+      "id": "fluorite",
+      "name": "Fluorite",
+      "scientific_name": "Calcium Fluoride",
+      "category": "Mineral",
+      "mohs_min": 4.0,
+      "mohs_max": 4.0,
+      "hardness_label": "4.0",
+      "luster": [
+        "vitreous"
+      ],
+      "grain_size": [
+        "crystalline",
+        "massive"
+      ],
+      "colors": [
+        "purple",
+        "green",
+        "blue",
+        "yellow",
+        "clear"
+      ],
+      "rgb_prototypes": [
+        [
+          124,
+          92,
+          162
+        ],
+        [
+          84,
+          152,
+          118
+        ],
+        [
+          96,
+          128,
+          178
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "low",
+        "color_variance": "medium",
+        "banding": true,
+        "specular": true
+      },
+      "streak": "white",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "average",
+      "cleavage_fracture": "Perfect octahedral cleavage in 4 directions",
+      "composition": [
+        "Calcium Fluoride (CaF2)"
+      ],
+      "chemical_formula": "CaF2",
+      "crystal_system": "Isometric (Cubic)",
+      "bc_zones": [
+        "omineca",
+        "intermontane"
+      ],
+      "description": "A vividly colored cubic mineral (defining Mohs 4) that frequently fluoresces bright blue-violet under UV light.",
+      "special_features": "Scratched by a steel knife but scratches a copper coin; breaks into triangular octahedral corners; does not fizz.",
+      "similar_rocks": [
+        {
+          "name": "Amethyst",
+          "diff": "Amethyst is Mohs 7 (scratches glass/steel) and has no flat cleavage planes."
+        },
+        {
+          "name": "Calcite",
+          "diff": "Calcite is softer (Mohs 3) and fizzes in vinegar."
+        }
+      ],
+      "economic_uses": "Hydrofluoric acid, aluminum smelting, steelmaking flux, and specialty optical lenses."
+    },
+    {
+      "id": "graphite",
+      "name": "Graphite",
+      "scientific_name": "Native Carbon",
+      "category": "Mineral",
+      "mohs_min": 1.0,
+      "mohs_max": 2.0,
+      "hardness_label": "1.0 - 2.0",
+      "luster": [
+        "metallic",
+        "submetallic",
+        "earthy"
+      ],
+      "grain_size": [
+        "foliated",
+        "massive"
+      ],
+      "colors": [
+        "black",
+        "dark_grey",
+        "silver"
+      ],
+      "rgb_prototypes": [
+        [
+          54,
+          56,
+          60
+        ],
+        [
+          78,
+          82,
+          86
+        ]
+      ],
+      "texture_profile": {
+        "edge_density": "medium",
+        "color_variance": "low",
+        "banding": false,
+        "specular": true
+      },
+      "streak": "black",
+      "acid_reaction": "none",
+      "magnetic": "none",
+      "heft": "light",
+      "cleavage_fracture": "Flaky basal cleavage; greasy smudges",
+      "composition": [
+        "Elemental Carbon (C)"
+      ],
+      "chemical_formula": "C",
+      "crystal_system": "Hexagonal",
+      "bc_zones": [
+        "omineca",
+        "coast"
+      ],
+      "description": "A soft, greasy, silver-black metallic mineral made of pure carbon. Writes directly on paper and smudges fingers dark grey.",
+      "special_features": "Extremely soft (scratched by fingernail), greasy feel, leaves dark grey/black smudges on skin and paper, lightweight.",
+      "similar_rocks": [
+        {
+          "name": "Galena",
+          "diff": "Galena is astonishingly heavy and breaks into hard shiny cubes; graphite is light and greasy."
+        },
+        {
+          "name": "Coal",
+          "diff": "Coal is brittle/blocky rather than greasy and metallic."
+        }
+      ],
+      "economic_uses": "Lithium-ion battery anodes, lubricants, refractories, and pencil leads."
+    }
+  ]
+}

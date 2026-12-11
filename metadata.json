@@ -1,6 +1,5 @@
 {
   "name": "RockID Pro",
-  "description": "Rock and mineral identification using Gemini 1.5 Pro and OpenMindat API.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "version": "2.0.0",
+  "description": "Offline-first hybrid rock and mineral identification PWA using on-device CV, Bayesian field tests, BC geology priors, IndexedDB, and optional apps-backend Gemini 2.5 Flash verification."
 }

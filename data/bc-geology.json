@@ -1,0 +1,62 @@
+{
+  "version": "1.0",
+  "region": "British Columbia Cordilleran Morphogeological Belts",
+  "note": "Simplified offline polygons/bounding boxes for regional geology priors. Works offline using browser GPS.",
+  "belts": [
+    {
+      "id": "insular",
+      "name": "Insular Belt (Vancouver Island & Haida Gwaii)",
+      "description": "Accreted oceanic volcanic arcs and marine basins\u2014abundant basalt, gabbro, limestone, chert, and coastal sedimentary rocks.",
+      "bounds": {
+        "lat_min": 48.2,
+        "lat_max": 54.6,
+        "lon_min": -133.5,
+        "lon_max": -123.3
+      }
+    },
+    {
+      "id": "coast",
+      "name": "Coast Belt (Coast Mountains)",
+      "description": "Massive granitic batholith complex\u2014dominated by granite, granodiorite, diorite, gneiss, and metamorphic pendants.",
+      "bounds": {
+        "lat_min": 49.0,
+        "lat_max": 59.5,
+        "lon_min": -131.0,
+        "lon_max": -121.5
+      }
+    },
+    {
+      "id": "intermontane",
+      "name": "Intermontane Belt (BC Central Interior & Prince George)",
+      "description": "Volcanic plateaus, accreted island-arc terranes, and glacial drift\u2014abundant basalt, andesite, granite, limestone, chert, jasper, agate, serpentinite, and copper-gold sulfides.",
+      "bounds": {
+        "lat_min": 49.0,
+        "lat_max": 59.9,
+        "lon_min": -127.0,
+        "lon_max": -120.0
+      }
+    },
+    {
+      "id": "omineca",
+      "name": "Omineca Belt (Cariboo, Columbia & Cassiar Mountains)",
+      "description": "High-grade metamorphic core complexes and plutons\u2014rich in schist, gneiss, marble, quartzite, granite, pegmatite, garnet, galena, and nephrite jade.",
+      "bounds": {
+        "lat_min": 49.0,
+        "lat_max": 60.0,
+        "lon_min": -123.5,
+        "lon_max": -115.8
+      }
+    },
+    {
+      "id": "foreland",
+      "name": "Foreland Belt (Rocky Mountains & Peace Region)",
+      "description": "Folded sedimentary cover\u2014dominated by limestone, dolostone, shale, sandstone, quartzite, siltstone, coal, and gypsum.",
+      "bounds": {
+        "lat_min": 49.0,
+        "lat_max": 60.0,
+        "lon_min": -120.5,
+        "lon_max": -114.0
+      }
+    }
+  ]
+}

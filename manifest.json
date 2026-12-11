@@ -1,0 +1,18 @@
+{
+  "name": "RockID Pro — Offline Field Geologist",
+  "short_name": "RockID Pro",
+  "description": "Offline-first rock and mineral identification PWA with on-device vision, guided field tests, and BC geology priors.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f4",
+  "theme_color": "#2D5A27",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
