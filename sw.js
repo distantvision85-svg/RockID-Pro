@@ -4,7 +4,7 @@
  * so the PWA launches and identifies rocks with zero internet connection.
  */
 
-const CACHE_NAME = 'rockid-pro-v2.0.0';
+const CACHE_NAME = 'rockid-pro-v2.0.1';
 const PRECACHE_ASSETS = [
   './',
   './index.html',

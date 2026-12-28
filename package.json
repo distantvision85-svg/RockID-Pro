@@ -1,6 +1,6 @@
 {
   "name": "rockid-pro",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "type": "module",
   "description": "Offline-first hybrid rock and mineral identification PWA",
   "scripts": {

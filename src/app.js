@@ -498,7 +498,15 @@ async function verifyWithCloudAI() {
 }
 
 async function requestCloudAI(scan) {
-  const base64Data = scan.imageBase64.split(',')[1];
+  const rawImg = scan.imageBase64 || '';
+  const commaIdx = rawImg.indexOf(',');
+  const header = commaIdx >= 0 ? rawImg.slice(0, commaIdx) : '';
+  const base64Data = commaIdx >= 0 ? rawImg.slice(commaIdx + 1) : rawImg;
+  if (!base64Data) {
+    throw new Error('Missing image data for Cloud AI analysis.');
+  }
+  const mimeMatch = header.match(/^data:([^;]+);base64$/i);
+  const imageMimeType = mimeMatch ? mimeMatch[1] : 'image/jpeg';
   const fieldContext = Object.entries(scan.fieldTests || {})
     .filter(([, v]) => v && v !== 'any')
     .map(([k, v]) => `${k}: ${v}`)
@@ -545,7 +553,7 @@ ${offlineHint}`;
         {
           parts: [
             { text: prompt },
-            { inline_data: { mime_type: 'image/jpeg', data: base64Data } },
+            { inline_data: { mime_type: imageMimeType, data: base64Data } },
           ],
         },
       ],
@@ -596,6 +604,7 @@ async function syncQueuedScans() {
 
   setLoading(true, `Syncing ${queued.length} queued specimen(s) with Cloud AI...`);
   let done = 0;
+  let lastError = '';
   for (const scan of queued) {
     try {
       scan.aiResult = await requestCloudAI(scan);
@@ -603,14 +612,19 @@ async function syncQueuedScans() {
       await saveScan(scan);
       done++;
     } catch (err) {
+      lastError = err?.message || String(err);
       console.warn(`Failed to sync scan ${scan.id}:`, err);
+      if (/\b(401|403)\b/.test(lastError)) {
+        break;
+      }
     }
   }
   state.scans = await listScans(100);
   renderHistory();
   renderSyncBanner();
   setLoading(false);
-  showToast(`Synced ${done} of ${queued.length} queued scan(s).`, done > 0 ? 'success' : 'error');
+  const errSuffix = done < queued.length && lastError ? ` (${lastError.slice(0, 80)})` : '';
+  showToast(`Synced ${done} of ${queued.length} queued scan(s).${errSuffix}`, done > 0 ? 'success' : 'error');
 }
 
 // --- Rendering Results (100% XSS-Safe via textContent / DOM Builders) ---
